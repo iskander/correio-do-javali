@@ -1,0 +1,10 @@
+[
+ {
+  "titre": "Dans la tête d'un LLM",
+  "url": "jeux/llm/",
+  "image": "img/jeux/llm.png",
+  "texte_fr": "Tournez les boutons, découpez en tokens, devinez le mot suivant et comparez modèle de base et assistant, avec un vrai petit modèle de langage.",
+  "texte_pt": "Roda os botões, corta em tokens, adivinha a palavra seguinte e compara modelo de base e assistente, com um verdadeiro pequeno modelo de linguagem.",
+  "texte_en": "Turn the knobs, cut text into tokens, guess the next word and compare a base model with an assistant, using a real small language model."
+ }
+]

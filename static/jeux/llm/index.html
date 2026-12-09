@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dans la tête d'un LLM · Correio do Javali</title>
+<link rel="stylesheet" href="llm.css">
+</head>
+<body>
+<header class="tete">
+  <div class="barre">
+    <a id="retour" href="../../numeros/16/" data-t="retour"></a>
+    <nav class="langues" aria-label="Langue / Língua / Language">
+      <button data-l="fr">FR</button><button data-l="pt">PT</button><button data-l="en">EN</button>
+    </nav>
+  </div>
+  <p class="surtitre" data-t="surtitre"></p>
+  <h1 data-t="titre"></h1>
+  <p class="intro" data-h="intro"></p>
+  <nav class="etapes" id="etapes"></nav>
+</header>
+
+<main id="contenu" aria-busy="true">
+
+<section id="m1" class="module">
+  <h2 data-t="m1_titre"></h2>
+  <p data-h="m1_intro"></p>
+  <div class="boutons">
+    <label><span data-t="m1_b1"></span> <output id="v1"></output><input type="range" id="b1" min="0" max="5000" step="50"></label>
+    <label><span data-t="m1_b2"></span> <output id="v2"></output><input type="range" id="b2" min="0" max="50000" step="500"></label>
+    <label><span data-t="m1_b3"></span> <output id="v3"></output><input type="range" id="b3" min="0" max="100000" step="1000"></label>
+  </div>
+  <table class="apparts">
+    <thead><tr><th data-t="m1_col.0"></th><th data-t="m1_col.1"></th><th data-t="m1_col.2"></th></tr></thead>
+    <tbody id="apparts"></tbody>
+  </table>
+  <div class="erreur-ligne">
+    <span data-t="m1_erreur"></span>
+    <strong id="erreur"></strong>
+    <span class="jauge"><i id="jauge"></i></span>
+  </div>
+  <p class="bravo" id="bravo" data-t="m1_bravo" hidden></p>
+  <div class="actions">
+    <button class="principal" id="auto" data-t="m1_auto"></button>
+    <button id="hasard" data-t="m1_hasard"></button>
+    <span class="pas" id="pas"></span>
+  </div>
+  <p class="retenir" data-h="m1_retenir"></p>
+</section>
+
+<section id="m2" class="module">
+  <h2 data-t="m2_titre"></h2>
+  <p data-h="m2_intro"></p>
+  <div id="tokens"></div>
+  <p class="retenir" data-h="m2_retenir"></p>
+</section>
+
+<section id="m3" class="module">
+  <h2 data-t="m3_titre"></h2>
+  <p data-h="m3_intro"></p>
+  <label class="choix-phrase"><span data-t="m3_phrase"></span>
+    <select id="phrase"></select>
+  </label>
+  <p class="phrase" id="phrase-vue" aria-live="polite"></p>
+  <p class="note-piege" id="note-piege" hidden></p>
+  <div class="audace">
+    <span data-t="m3_audace"></span>
+    <div class="crans" id="audace" role="radiogroup" aria-describedby="audace-aide">
+      <label><input type="radio" name="audace" value="0"><span>0,5</span></label>
+      <label><input type="radio" name="audace" value="1" checked><span>1</span></label>
+      <label><input type="radio" name="audace" value="2"><span>1,5</span></label>
+    </div>
+  </div>
+  <p class="aide" id="audace-aide" data-t="m3_audace_aide"></p>
+  <ol class="barres" id="barres"></ol>
+  <div class="actions"><button class="principal" id="tirer" data-t="m3_tirer"></button></div>
+  <p class="aide" data-t="m3_complete"></p>
+  <p class="aide" id="ensuite" data-t="m3_ensuite" hidden></p>
+  <p class="retenir" data-h="m3_retenir"></p>
+</section>
+
+<section id="m4" class="module">
+  <h2 data-t="m4_titre"></h2>
+  <p data-h="m4_intro"></p>
+  <div class="questions" id="questions" role="tablist"></div>
+  <div class="duel">
+    <article class="reponse">
+      <h3 data-t="m4_base"></h3><p class="aide" data-t="m4_base_aide"></p>
+      <div class="texte" id="r-base"></div>
+    </article>
+    <article class="reponse assistant">
+      <h3 data-t="m4_assistant"></h3><p class="aide" data-t="m4_assistant_aide"></p>
+      <div class="texte" id="r-assistant"></div>
+    </article>
+  </div>
+  <div class="juge"><h3 data-t="m4_juge"></h3><p id="juge"></p></div>
+  <p class="retenir" data-h="m4_retenir"></p>
+</section>
+
+<section class="module fin">
+  <h2 data-t="fin_titre"></h2>
+  <p data-t="fin_texte"></p>
+</section>
+</main>
+
+<footer class="pied">
+  <p><span id="pastilles" class="ia"></span> <a id="lien-ia" href="../../ia/" data-t="ia_aide"></a></p>
+  <p data-t="ia_texte"></p>
+</footer>
+<script src="llm.js"></script>
+</body>
+</html>
