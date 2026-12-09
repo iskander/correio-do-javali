@@ -1,0 +1,2676 @@
+{
+ "meta": {
+  "numero": 16,
+  "mois_pt": "Novembro 2026",
+  "mois_fr": "Novembre 2026",
+  "mois_en": "November 2026"
+ },
+ "articles": [
+  {
+   "rubrique": "actualites",
+   "titre": "États-Unis : les démocrates reprennent le Congrès",
+   "langue": "fr",
+   "ia": [
+    {
+     "l": "I",
+     "n": "h"
+    },
+    {
+     "l": "P",
+     "n": "m"
+    },
+    {
+     "l": "A",
+     "n": "m"
+    },
+    {
+     "l": "V",
+     "n": "m"
+    },
+    {
+     "l": "E",
+     "n": "m"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2026/11/03/midterm-elections-2026-live-updates.html",
+     "media": "CNBC",
+     "titre": "Soirée électorale : les démocrates reprennent le Sénat et la Chambre",
+     "date": "2026-11-03",
+     "note": "la date du scrutin, le 3 novembre"
+    },
+    {
+     "url": "https://ballotpedia.org/United_States_Senate_elections,_2026",
+     "media": "Ballotpedia",
+     "titre": "Élections sénatoriales de 2026",
+     "date": "2026-12-02",
+     "note": "35 sièges du Sénat en jeu, dont deux partielles"
+    },
+    {
+     "url": "https://www.yahoo.com/news/politics/article/final-2026-midterm-election-results-democrats-reach-258-house-seats-their-most-since-1992-as-foxx-concedes-in-north-carolina-what-they-can-and-cant-do-next-182515399.html",
+     "media": "Yahoo News",
+     "titre": "Résultats finaux des midterms 2026",
+     "date": "2026-11-25",
+     "note": "259 sièges à la Chambre, 56 au Sénat, neuf bascules"
+    },
+    {
+     "url": "https://publicsenat.fr/actualites/international/etats-unis-les-democrates-remportent-largement-les-elections-de-mi-mandat-trump-reconnait-sa-defaite",
+     "media": "Public Sénat",
+     "titre": "Les démocrates remportent largement les élections de mi-mandat",
+     "date": "2026-11-04",
+     "note": "bascules sénatoriales, acceptation des résultats, veto, citation de Todd Belt"
+    },
+    {
+     "url": "https://www.fox5atlanta.com/news/hakeem-jeffries-to-make-history-first-black-house-speaker",
+     "media": "Fox 5 Atlanta",
+     "titre": "Hakeem Jeffries, premier président noir de la Chambre",
+     "date": "2026-11-04",
+     "note": "Jeffries, premier président noir, vote au 3 janvier 2027"
+    },
+    {
+     "url": "https://www.atlantanewsfirst.com/2026/11/04/democrat-hakeem-jeffries-poised-make-history-first-black-speaker-house/?outputType=amp",
+     "media": "Atlanta News First",
+     "titre": "Jeffries en passe de devenir président de la Chambre",
+     "date": "2026-11-04",
+     "note": "Jeffries pourrait être le premier président noir"
+    },
+    {
+     "url": "https://wjla.com/news/nation-world/president-donald-trump-says-he-will-accept-midterm-results-work-with-democrats-after-gop-republican-losses-blue-wave-election-night-congress-senate-house",
+     "media": "WJLA",
+     "titre": "Trump dit qu'il acceptera les résultats",
+     "date": "2026-11-04",
+     "note": "message du 3 novembre au soir et acceptation des résultats"
+    },
+    {
+     "url": "https://www.presidency.ucsb.edu/documents/truth-social-posts-november-5-2026",
+     "media": "UCSB Presidency Project",
+     "titre": "Messages Truth Social du 5 novembre 2026",
+     "date": "2026-11-05",
+     "note": "Trump répète qu'il n'était pas sur le bulletin"
+    },
+    {
+     "url": "https://political.org/2026/11/01/trump-says-hell-become-mr-veto-if-democrats-win-congress-in-midterms/",
+     "media": "Political.org",
+     "titre": "Trump dit qu'il sera « Mr. Veto »",
+     "date": "2026-11-01",
+     "note": "l'expression « Mr. Veto », avant le vote, avec « probably »"
+    },
+    {
+     "url": "https://www.foxnews.com/media/trump-touts-ultimate-power-veto-democrats-win-control-house-senate.amp",
+     "media": "Fox News",
+     "titre": "Trump vante le « pouvoir ultime » du veto",
+     "date": "2026-11-03",
+     "note": "Trump vante le veto comme « pouvoir ultime »"
+    },
+    {
+     "url": "https://www.law.cornell.edu/constitution-conan/article-1/section-7/clause-2/the-veto-power",
+     "media": "Cornell LII",
+     "titre": "Le droit de veto (Constitution, art. I, sect. 7)",
+     "date": "2026-12-02",
+     "note": "majorité des deux tiers dans chaque chambre pour passer outre"
+    },
+    {
+     "url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/constitution.htm",
+     "media": "Sénat des États-Unis",
+     "titre": "Texte de la Constitution",
+     "date": "2026-12-02",
+     "note": "deux tiers, 22e amendement, 3 janvier (20e amendement)"
+    },
+    {
+     "url": "https://news.ballotpedia.org/2026/10/01/trump-issued-eleven-executive-orders-in-september-bringing-his-total-across-both-terms-to-508/",
+     "media": "Ballotpedia",
+     "titre": "Décrets de Trump : 288 au 1er octobre 2026",
+     "date": "2026-10-01",
+     "note": "ordre de grandeur des décrets, 288 au 1er octobre"
+    },
+    {
+     "url": "https://abc7.com/story/trump-says-he-plans-tremendous-numbers-pardons-2nd-half-term/20026853/",
+     "media": "ABC7",
+     "titre": "Trump prévoit « un très grand nombre » de grâces",
+     "date": "2026-11-09",
+     "note": "grâces annoncées ; Trump dit pouvoir se gracier"
+    },
+    {
+     "url": "https://www.pbs.org/newshour/amp/politics/trump-says-he-has-absolute-right-to-pardon-himself",
+     "media": "PBS NewsHour",
+     "titre": "Trump dit avoir le droit absolu de se gracier",
+     "date": "2018-06-04",
+     "note": "la déclaration de 2018 sur l'auto-grâce"
+    },
+    {
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-2/clause-1/presidential-self-pardons",
+     "media": "Cornell LII",
+     "titre": "L'auto-grâce présidentielle",
+     "date": "2026-12-02",
+     "note": "question juridique non tranchée, aucun précédent judiciaire"
+    },
+    {
+     "url": "https://www.foxnews.com/politics/trump-marks-80th-birthday-second-octogenarian-sitting-president-utterly-defies-age",
+     "media": "Fox News",
+     "titre": "Trump fête ses 80 ans",
+     "date": "2026-06-14",
+     "note": "Trump a 80 ans depuis le 14 juin 2026"
+    },
+    {
+     "url": "https://elections.gwu.edu/node/896",
+     "media": "GWU Election Hub",
+     "titre": "Todd Belt, professeur de gestion politique",
+     "date": "2026-07-15",
+     "note": "fonction de Todd Belt à l'université George Washington"
+    },
+    {
+     "url": "https://aljazeera.com/news/2026/11/2/how-the-presidents-party-has-fared-in-every-us-midterm-election-since-1946",
+     "media": "Al Jazeera",
+     "titre": "Le parti du président aux midterms depuis 1946",
+     "date": "2026-11-02",
+     "note": "parti du président battu 18 fois sur 20 à la Chambre"
+    },
+    {
+     "url": "https://www.lemonde.fr/international/article/2026/11/04/midterms-2026-donald-trump-futur-canard-boiteux-se-prepare-a-un-siege-de-la-maison-blanche_6806110_3210.html",
+     "media": "Le Monde",
+     "titre": "Trump, entre « canard boiteux » et « M. Veto »",
+     "date": "2026-11-04",
+     "note": "M. Veto, 292 décrets, grâces, deux tiers, Vance et Rubio"
+    },
+    {
+     "url": "https://www.kuow.org/npr-news/2026-11-03/democrats-win-full-control-of-congress-ushering-in-a-new-era-of-divided-government",
+     "media": "NPR",
+     "titre": "Les démocrates prennent tout le Congrès",
+     "date": "2026-11-03",
+     "note": "majorité dans les deux chambres, sièges gagnés, Jeffries"
+    },
+    {
+     "url": "https://www.wbtv.com/2026/11/24/democrats-clinch-historic-house-majority-least-259-seats-largest-since-1990/?outputType=amp",
+     "media": "WBTV (AP)",
+     "titre": "Une majorité démocrate historique à la Chambre",
+     "date": "2026-11-24",
+     "note": "259 sièges démocrates, 173 républicains, colère contre les prix"
+    },
+    {
+     "url": "https://www.wsmv.com/2026/11/18/democrats-flipped-9-us-senate-seats-midterms-most-almost-70-years/?outputType=amp",
+     "media": "WSMV (AP)",
+     "titre": "Les démocrates reprennent neuf sièges au Sénat",
+     "date": "2026-11-18",
+     "note": "Sénat à 56 contre 44 en janvier"
+    },
+    {
+     "url": "https://www.inquirer.com/politics/election/midterm-election-results-trump-rebuke-20261104.html",
+     "media": "Philadelphia Inquirer (NYT)",
+     "titre": "Les électeurs désavouent Trump",
+     "date": "2026-11-04",
+     "note": "droits de douane, prix, guerre avec l'Iran"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/3/10/us-consumers-express-dismay-over-rising-gas-prices-after-attack-on-iran",
+     "media": "Al Jazeera",
+     "titre": "L'essence flambe après l'attaque contre l'Iran",
+     "date": "2026-03-10",
+     "note": "guerre avec l'Iran depuis le 28 février, prix de l'essence"
+    }
+   ],
+   "images": []
+  },
+  {
+   "rubrique": "actualites",
+   "titre": "Arranjar casa quando se é jovem: a revolta cresce, de Lisboa a Bruxelas",
+   "langue": "pt",
+   "ia": [
+    {
+     "l": "I",
+     "n": "h"
+    },
+    {
+     "l": "P",
+     "n": "m"
+    },
+    {
+     "l": "A",
+     "n": "m"
+    },
+    {
+     "l": "V",
+     "n": "m"
+    },
+    {
+     "l": "E",
+     "n": "m"
+    },
+    {
+     "l": "T",
+     "n": "i"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/11/14/des-milliers-de-portugais-manifestent-contre-la-crise-du-logement-YMTWN7MYBBCL7FMMHWLIT5GDDU/",
+     "media": "DH (Belga)",
+     "titre": "Des milliers de Portugais manifestent contre la crise du logement",
+     "date": "2026-11-14",
+     "note": "manifestations du 14 novembre, une trentaine de villes, slogan, projet d'expulsions"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/14/tens-of-thousands-march-in-latest-portugal-housing-protests",
+     "media": "Al Jazeera",
+     "titre": "Des dizaines de milliers de manifestants au Portugal pour le logement",
+     "date": "2026-11-14",
+     "note": "plus de 30 villes, loyers +68 % depuis 2020"
+    },
+    {
+     "url": "https://fr.euronews.com/2026/11/15/au-portugal-des-milliers-de-manifestants-contre-la-crise-du-logement",
+     "media": "Euronews",
+     "titre": "Au Portugal, des milliers de manifestants contre la crise du logement",
+     "date": "2026-11-15",
+     "note": "Casa para Viver, 32 villes, projet de loi sur expulsions"
+    },
+    {
+     "url": "https://fr.le360.ma/monde/portugal-manifestations-contre-la-flambee-des-loyers-et-la-crise-du-logement_KT5LWH3UMZEVLESTVRO6FTBK54/",
+     "media": "Le360",
+     "titre": "Portugal : manifestations contre la flambée des loyers",
+     "note": "citation de David, 60 000 manifestants selon les organisateurs"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/21/thousands-protest-across-europe-over-living-costs-and-housing",
+     "media": "Al Jazeera",
+     "titre": "Des milliers de manifestants en Europe contre la vie chère",
+     "date": "2026-11-21",
+     "note": "manifestations du 21 novembre, Gen Z, Zagreb sans lien avec vie chère"
+    },
+    {
+     "url": "https://fr.euronews.com/2026/11/13/eurostat-le-ratio-prix-immobiliersrevenus-grimpe-dans-lue-rendant-lachat-plus-difficile",
+     "media": "Euronews",
+     "titre": "Eurostat : le ratio prix/revenus grimpe dans l'UE",
+     "date": "2026-11-13",
+     "note": "Portugal, plus forte hausse du ratio prix/revenus, +60,8 %"
+    },
+    {
+     "url": "https://www.brusselstimes.com/2399839/eu-house-prices-outpace-incomes-as-affordability-gap-widens-over-a-decade",
+     "media": "Brussels Times",
+     "titre": "Les prix des logements dépassent les revenus dans l'UE",
+     "note": "Portugal +60,8 % entre 2015 et 2025"
+    },
+    {
+     "url": "https://bx1.be/categories/news/comment-les-menages-bruxellois-repartissent-ils-leur-budget/",
+     "media": "BX1",
+     "titre": "Comment les ménages bruxellois répartissent-ils leur budget",
+     "note": "part du logement : 30,6 % en Belgique, 34,6 % à Bruxelles"
+    },
+    {
+     "url": "https://fr.businessam.be/?p=183936",
+     "media": "Business AM",
+     "titre": "Les Belges consacrent un tiers du budget familial au logement",
+     "note": "30,6 % du budget consacré au logement en 2024"
+    },
+    {
+     "url": "https://www.lavenir.net/actu/societe/2026/11/16/logement-de-nombreux-belges-peinent-a-payer-leur-loyer-ou-leur-credit-hypothecaire-X2DMBZNRKVFJXJJQWU6J53PJCI/",
+     "media": "L'Avenir",
+     "titre": "Logement : de nombreux Belges peinent à payer leur loyer",
+     "date": "2026-11-16",
+     "note": "étude vdk, près de quatre locataires sur dix en difficulté"
+    },
+    {
+     "url": "https://news.comm2you.be/les-frais-de-logement-pesent-de-plus-en-plus-lourd-une-personne-sur-trois-a-du-mal-a-rembourser-son-credit-immobilier-et-la-situation-est-encore-plus-difficile-pour-les-locataires",
+     "media": "Comm2You (vdk bank)",
+     "titre": "Les frais de logement pèsent de plus en plus lourd",
+     "date": "2026-11-17",
+     "note": "quatre locataires sur dix en difficulté, jeunes acheteurs dépassent leur budget"
+    },
+    {
+     "url": "https://businessam.be/wonen-wordt-steeds-duurder-meer-dan-een-derde-van-de-belgen-worstelt-met-woonkosten",
+     "media": "Business AM",
+     "titre": "Se loger coûte plus cher : plus d'un tiers des Belges en difficulté",
+     "date": "2026-11-16",
+     "note": "plus d'un tiers des Belges peinent à payer loyer ou crédit"
+    },
+    {
+     "url": "https://www.parismatch.be/actualites/societe/2026/11/23/mobilisation-nationale-a-bruxelles-les-rues-de-la-capitale-remplie-de-manifestants-photos-RBQVL5HXARB6JBGTFB635YOME4/",
+     "media": "Paris Match Belgique",
+     "titre": "Mobilisation nationale à Bruxelles : les rues remplies de manifestants",
+     "date": "2026-11-23",
+     "note": "plusieurs dizaines de milliers de manifestants, front commun syndical"
+    },
+    {
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250923-1",
+     "media": "Eurostat",
+     "titre": "À quel âge les jeunes de l'UE quittent-ils le foyer ?",
+     "date": "2025-09-23",
+     "note": "âge moyen 26,2 ans en 2024 ; Espagne, Italie, Grèce"
+    },
+    {
+     "url": "https://www.brusselstimes.com/2318655/young-adults-in-the-eu-delaying-independence-as-home-leaving-age-climbs-further",
+     "media": "Brussels Times",
+     "titre": "Les jeunes de l'UE retardent leur indépendance",
+     "date": "2026-09-15",
+     "note": "âge moyen de départ 26,3 ans en 2025"
+    },
+    {
+     "url": "https://commission.europa.eu/news-and-media/news/making-sure-no-generation-gets-left-behind-2026-03-05_en",
+     "media": "Commission européenne",
+     "titre": "Ne laisser aucune génération de côté",
+     "date": "2026-03-05",
+     "note": "première stratégie pour l'équité entre les générations"
+    },
+    {
+     "url": "https://www.lemonde.fr/international/video/2026/11/22/video-manifestations-de-la-gen-z-et-contre-la-vie-chere-retour-sur-un-week-end-de-mobilisation-en-europe_6814237_3210.html",
+     "media": "Le Monde",
+     "titre": "Gen Z et vie chère : un week-end de mobilisation en Europe",
+     "date": "2026-11-22",
+     "note": "cortèges européens, loyer portugais doublé depuis 2017"
+    },
+    {
+     "url": "https://youtu.be/DSty_z8rwmA",
+     "media": "EU Made Simple (YouTube)",
+     "titre": "La vraie raison de la colère de la génération Z",
+     "date": "2026-11-01",
+     "note": "pauvreté des 25-29 ans doublée, colère jugée justifiée",
+     "video": true
+    }
+   ],
+   "images": []
+  },
+  {
+   "rubrique": "actualites",
+   "titre": "Visites domiciliaires : la police pourra entrer chez des sans-papiers",
+   "langue": "fr",
+   "ia": [
+    {
+     "l": "I",
+     "n": "h"
+    },
+    {
+     "l": "P",
+     "n": "m"
+    },
+    {
+     "l": "A",
+     "n": "m"
+    },
+    {
+     "l": "V",
+     "n": "m"
+    },
+    {
+     "l": "E",
+     "n": "m"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rtbf.be/article/visites-domiciliaires-la-chambre-a-approuve-la-loi-sur-les-visites-domiciliaires-11811589",
+     "media": "RTBF",
+     "titre": "La Chambre a approuvé la loi",
+     "date": "2026-11-06",
+     "note": "comparaison « parfaitement trompeuse » selon la ministre"
+    },
+    {
+     "url": "https://www.lavenir.net/actu/belgique/politique/2026/11/06/visites-domiciliaires-accusations-indignations-et-bras-de-fer-juridique-retour-sur-une-nuit-sous-tension-a-la-chambre-WVKCZ63IXJEK3CPPABKB2QQXHM/",
+     "media": "L'Avenir",
+     "titre": "Une nuit sous tension à la Chambre",
+     "date": "2026-11-06",
+     "note": "résultat 80 contre 35, partis, article 15, balises"
+    },
+    {
+     "url": "https://www.dhnet.be/actu/belgique/2026/11/06/nuit-de-tension-a-la-chambre-malgre-la-contestation-la-loi-sur-les-visites-domiciliaires-est-adoptee-7TFWDZVUAVGZVI634OH7J7HNZE/",
+     "media": "La DH",
+     "titre": "Nuit de tension : la loi est adoptée",
+     "date": "2026-11-06",
+     "note": "dix heures de débat, « parfaitement trompeuse », Ducarme, manifestations"
+    },
+    {
+     "url": "https://www.cire.be/visites-domiciliaires-faq/",
+     "media": "Ciré",
+     "titre": "Visites domiciliaires : questions et réponses",
+     "date": "2026-11-10",
+     "note": "critère d'ordre public, pas de recours contre l'autorisation"
+    },
+    {
+     "url": "https://www.cire.be/information-importante-sur-les-visites-domiciliaires/",
+     "media": "Ciré",
+     "titre": "Information importante sur les visites domiciliaires",
+     "date": "2026-11-16",
+     "note": "aucun recours mentionné au 16 novembre, entrée en vigueur"
+    },
+    {
+     "url": "https://fr.const-court.be/judgments/pending-cases",
+     "media": "Cour constitutionnelle",
+     "titre": "Affaires pendantes (rôles 8804 et 8815)",
+     "date": "2026-12-02",
+     "note": "recours introduits, loi du 12 novembre 2026"
+    },
+    {
+     "url": "https://lpost.be/visites-domiciliaires-les-deputes-votent-une-loi-controversee-mais-neteignent-pas-la-mobilisation-contre-le-texte/",
+     "media": "L-Post",
+     "titre": "Loi votée, la mobilisation continue",
+     "date": "2026-11-06",
+     "note": "hébergeurs non poursuivis, avocats visent l'annulation"
+    },
+    {
+     "url": "https://www.rtbf.be/article/la-loi-sur-les-visites-domiciliaires-respecte-t-elle-la-constitution-ce-que-dit-le-droit-11813007",
+     "media": "RTBF",
+     "titre": "La loi respecte-t-elle la Constitution ?",
+     "date": "2026-11-09",
+     "note": "article 15, recours annoncé, juge d'instruction sans recours"
+    },
+    {
+     "url": "https://www.rtbf.be/article/dans-notre-pays-les-visites-domiciliaires-existent-deja-affirme-denis-ducarme-mr-qui-n-y-voit-rien-de-nouveau-11813391",
+     "media": "RTBF",
+     "titre": "Ducarme : les visites existent déjà",
+     "date": "2026-11-10",
+     "note": "argument de la majorité, Constitution, OCAM"
+    },
+    {
+     "url": "https://vieassociative.be/actualites/visites-a-domicile-des-personnes-sans-droit-de-sejour-la-nouvelle-loi-est-controversee-politiquement-et-juridiquement/",
+     "media": "Vie associative",
+     "titre": "Une loi controversée politiquement et juridiquement",
+     "date": "2026-11-09",
+     "note": "conditions cumulatives, entrée en vigueur, évaluation à 18 mois"
+    },
+    {
+     "url": "https://www.brusselstimes.com/belgium/2373939/is-belgium-creating-its-own-ice-ministers-and-campaigners-disagree/",
+     "media": "The Brussels Times",
+     "titre": "Une police de type ICE ? Ministres et militants s'opposent",
+     "date": "2026-10-27",
+     "note": "collectif No ICE in Belgium, rassemblements du 4 novembre"
+    },
+    {
+     "url": "https://vanbossuyt.belgium.be/fr/actualites/feu-vert-aux-visites-domiciliaires-chez-des-criminels-en-sejour-illegal",
+     "media": "Cabinet Van Bossuyt",
+     "titre": "Feu vert aux visites domiciliaires",
+     "date": "2026-04-03",
+     "note": "ministre porteuse du projet, juge d'instruction requis"
+    },
+    {
+     "url": "https://francais.n-va.be/actualite/adoption-historique-de-la-loi-sur-les-visites-domiciliaires-il-en-va-de-la-securite-de-nos",
+     "media": "N-VA",
+     "titre": "Adoption historique de la loi",
+     "date": "2026-11-06",
+     "note": "position de la N-VA, autorisation du juge d'instruction"
+    },
+    {
+     "url": "https://www.parismatch.be/actualites/politique/2026/11/06/le-roi-a-refuse-la-demission-de-bart-de-wever-IPPE6LHZGFCVHI44PQL3YGXC6E/",
+     "media": "Paris Match Belgique",
+     "titre": "Le roi refuse la démission de De Wever",
+     "date": "2026-11-06",
+     "note": "démission du 2 novembre, refus du 6 novembre"
+    },
+    {
+     "url": "https://www.parismatch.be/actualites/politique/2026/11/02/budget-federal-bart-de-wever-a-bien-remis-sa-demission-au-roi-qui-tient-sa-decision-en-suspens-LQRH6NAISZAKXJHBCYNTRQDD7I/",
+     "media": "Paris Match Belgique",
+     "titre": "De Wever a remis sa démission au roi",
+     "date": "2026-11-02",
+     "note": "démission remise le 2 novembre, décision du roi en suspens"
+    },
+    {
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/11/12/crise-gouvernementale-de-wever-dit-esperer-partager-un-message-positif-avec-le-roi-lundi-prochain-YFLY73UDORGOXHBKG7NQRS3444/",
+     "media": "La DH",
+     "titre": "Crise gouvernementale : De Wever espère un message positif",
+     "date": "2026-11-12",
+     "note": "refus royal « vendredi dernier », suite de la crise"
+    },
+    {
+     "url": "https://www.lalibre.be/belgique/politique-belge/2018/01/24/lexamen-du-projet-de-loi-sur-les-visites-domiciliaires-est-reporte-YNRFGPCDFFFDHCGAZHAYLQ5XQQ/",
+     "media": "La Libre",
+     "titre": "Examen du projet Francken reporté",
+     "date": "2018-01-24",
+     "note": "précédent Francken, projet examiné en 2018"
+    },
+    {
+     "url": "https://www.lemonde.fr/international/article/2026/11/06/belgique-apres-l-adoption-d-un-projet-de-loi-controverse-autorisant-la-police-a-des-visites-domiciliaires-ses-opposants-denoncent-un-ice-a-la-belge_6807738_3210.html",
+     "media": "Le Monde",
+     "titre": "Visites domiciliaires : un « ICE à la belge » ?",
+     "date": "2026-11-06",
+     "note": "vote, arguments des deux camps, Ocam, magistrats, Ciré"
+    },
+    {
+     "url": "https://www.lachambre.be/doc/PCRI/pdf/56/ip147.pdf",
+     "media": "Chambre des représentants",
+     "titre": "Compte rendu du débat sur les visites domiciliaires",
+     "date": "2026-11-05",
+     "note": "abstention du Vlaams Belang et ses raisons"
+    },
+    {
+     "url": "https://www.dhnet.be/actu/belgique/2026/11/04/des-milliers-de-personnes-encerclent-le-palais-de-justice-en-chaine-humaine-pour-protester-contre-les-visites-domiciliaires-QTXFDCKG45FOLO7BUGAK5VN5NI/",
+     "media": "La DH",
+     "titre": "Des milliers de personnes encerclent le Palais de Justice",
+     "date": "2026-11-04",
+     "note": "chaîne humaine du 4 novembre à Bruxelles"
+    },
+    {
+     "url": "https://laicite.be/visites-domiciliaires-une-chaine-humaine-autour-du-palais-de-justice-et-plus-de-50-rassemblements-partout-en-belgique/",
+     "media": "Centre d'Action Laïque",
+     "titre": "Une chaîne humaine et plus de 50 rassemblements",
+     "date": "2026-11-03",
+     "note": "rassemblements dans le pays, collectif No ICE in Belgium"
+    }
+   ],
+   "images": []
+  },
+  {
+   "rubrique": "actualites",
+   "titre": "Cyberattaques : nos données et nos frigos dans le viseur",
+   "langue": "fr",
+   "ia": [
+    {
+     "l": "I",
+     "n": "h"
+    },
+    {
+     "l": "P",
+     "n": "m"
+    },
+    {
+     "l": "A",
+     "n": "m"
+    },
+    {
+     "l": "V",
+     "n": "m"
+    },
+    {
+     "l": "E",
+     "n": "m"
+    },
+    {
+     "l": "R",
+     "n": "i"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.dhnet.be/actu/belgique/2026/11/25/la-plus-grande-attaque-informatique-jamais-decouverte-en-flandre-les-donnees-d12-million-de-flamands-volees-a-laide-dun-agent-dia-DX6DSHM5V5FYRN5CEXTBGQUXLM/",
+     "media": "La DH",
+     "titre": "La plus grande attaque informatique en Flandre",
+     "date": "2026-11-25",
+     "note": "dates, 1,2 million, DeepSeek, citations, données volées"
+    },
+    {
+     "url": "https://www.dhnet.be/actu/belgique/2026/11/30/les-donnees-d12-million-de-flamands-volees-le-bilan-des-commune-touchees-revu-a-la-hausse-323VCABR35AE7B3APWHKKZHZYI/",
+     "media": "La DH",
+     "titre": "Le bilan des communes touchées revu à la hausse",
+     "date": "2026-11-30",
+     "note": "142 communes, Dilbeek, Overijse, Rhode-Saint-Genèse, vigilance"
+    },
+    {
+     "url": "https://itdaily.fr/blogs/securite/donnees-personnelles-communes-flamandes-deepseek-hack/",
+     "media": "ITdaily",
+     "titre": "Un pirate vole les données de Flamands : 142 communes",
+     "date": "2026-11-30",
+     "note": "142 communes, plus de 150 possibles, serveur sans chiffrement"
+    },
+    {
+     "url": "https://itdaily.fr/nouvelles/securite/piratage-parcs-a-conteneurs-liste-communes-touchees/",
+     "media": "ITdaily",
+     "titre": "Piratage des parcs à conteneurs : la liste des communes",
+     "date": "2026-11-30",
+     "note": "communes du Brabant flamand touchées (Dilbeek, Overijse, Rhode-Saint-Genèse)"
+    },
+    {
+     "url": "https://www.afvalgids.nl/impact-van-datalek-recyclageparken-blijft-groeien-nu-al-meer-dan-150-gemeenten-getroffen/",
+     "media": "Afvalgids",
+     "titre": "Le bilan grimpe : plus de 150 communes touchées",
+     "date": "2026-12-01",
+     "note": "le CCB parle de plus de 150 communes"
+    },
+    {
+     "url": "https://incyber.org/article/belgique-agent-ia-pirate-120-communes",
+     "media": "Incyber",
+     "titre": "Un agent d'IA pirate 120 communes",
+     "date": "2026-11-30",
+     "note": "bilan intermédiaire de 120 communes, rôle de Secutec"
+    },
+    {
+     "url": "https://www.test-aankoop.be/hightech/phishing/nieuws/datalek-recyclageparken-vlaanderen",
+     "media": "Test-Achats",
+     "titre": "Fuite de données des parcs à conteneurs : se protéger",
+     "date": "2026-11-25",
+     "note": "conseils de protection, signalement à Safeonweb, 1,2 million non confirmé"
+    },
+    {
+     "url": "https://holahageland.net/2026/12/01/update-datalek-recyclageparken-rijksregisternummers-en-info-betaalkaarten-allicht-gelekt-in-aarschot/",
+     "media": "Hola Hageland",
+     "titre": "Aarschot : numéros de registre national probablement fuités",
+     "date": "2026-12-01",
+     "note": "types de données, derniers chiffres des cartes"
+    },
+    {
+     "url": "https://www.police.be/5912/actualites/pourquoi-envoyer-les-messages-suspects-suspectsafeonwebbe",
+     "media": "Police fédérale",
+     "titre": "Pourquoi envoyer les messages suspects à Safeonweb ?",
+     "date": "2024-02-26",
+     "note": "l'adresse de signalement de Safeonweb et le rôle du CCB"
+    },
+    {
+     "url": "https://www.leclubdesjuristes.com/en-bref/piratage-du-fisc-un-deuxieme-suspect-mis-en-examen-18107/",
+     "media": "Le Club des juristes",
+     "titre": "Piratage du fisc : un deuxième suspect mis en examen",
+     "date": "2026-10-29",
+     "note": "âges, pseudonymes, statuts judiciaires, 678 000 personnes"
+    },
+    {
+     "url": "https://journalducoin.com/actualites/piratage-fisc-casquette-16-ans-mis-en-examen-infostealer-crypto/",
+     "media": "Journal du Coin",
+     "titre": "Piratage du fisc : Casquette, 16 ans, mis en examen",
+     "date": "2026-10-29",
+     "note": "infostealers, revente affirmée par ZeroBytes, 15 ans au moment des faits"
+    },
+    {
+     "url": "https://kulturegeek.fr/news-362835/piratage-impots-deuxieme-suspect-16-ans-mis-examen",
+     "media": "KultureGeek",
+     "titre": "Piratage des impôts : un deuxième suspect de 16 ans",
+     "date": "2026-10-29",
+     "note": "présomption d'innocence, revente non vérifiée, identifiants d'agents"
+    },
+    {
+     "url": "https://www.clubic.com/actualite-628363-piratage-des-impots-un-hacker-de-18-ans-place-en-detention-provisoire.html",
+     "media": "Clubic",
+     "titre": "Piratage des impôts : un hacker de 18 ans écroué",
+     "date": "2026-09-05",
+     "note": "détention provisoire du suspect de 18 ans, dates d'enquête"
+    },
+    {
+     "url": "https://www.malwarebytes.com/fr/blog/threat-intel/2026/06/pirated-pc-games-are-delivering-password-stealing-malware",
+     "media": "Malwarebytes",
+     "titre": "Les jeux piratés diffusent des logiciels voleurs de mots de passe",
+     "date": "2026-06-08",
+     "note": "jeux piratés et logiciels voleurs de mots de passe"
+    },
+    {
+     "url": "https://www.dhnet.be/actu/belgique/2026/11/02/nouvel-incident-informatique-et-frigos-en-surchauffe-chez-delhaize-ce-lundi-ce-que-lon-sait-CMVTA2P4UZCZHCWPLMAFVRN7PM/",
+     "media": "La DH",
+     "titre": "Frigos en surchauffe chez Delhaize",
+     "date": "2026-11-02",
+     "note": "attaque vers minuit, dégivrage à distance, une quarantaine de Delhaize"
+    },
+    {
+     "url": "https://www.lavenir.net/actu/2026/11/02/des-cyberpirates-ont-vide-les-frigos-et-congelos-de-plus-de-70-de-nos-supermarches-CVOVO2L2DRBM5OJF2ZUKR5SH2Y/",
+     "media": "L'Avenir",
+     "titre": "Plus de 70 supermarchés belges visés",
+     "date": "2026-11-02",
+     "note": "70 à 75 magasins, dégivrage, nourriture jetée"
+    },
+    {
+     "url": "https://fr.euronews.com/2026/11/02/cyberattaque-sur-des-supermarches-belges-frigos-a-70-c-100-000-de-nourriture-jetee",
+     "media": "Euronews",
+     "titre": "Frigos à 70 °C, nourriture jetée",
+     "date": "2026-11-02",
+     "note": "nourriture détruite, magasins belges et pays touchés"
+    },
+    {
+     "url": "https://fr.euronews.com/2026/11/03/cyberattaque-contre-frigos-de-supermarches-dans-neuf-pays-europeens",
+     "media": "Euronews",
+     "titre": "Neuf pays européens touchés",
+     "date": "2026-11-03",
+     "note": "liste de neuf pays touchés le 2 novembre"
+    },
+    {
+     "url": "https://thehackernews.com/2026/11/second-wave-of-cyberattacks-hits.html",
+     "media": "The Hacker News",
+     "titre": "Deuxième vague d'attaques en Europe",
+     "date": "2026-11-03",
+     "note": "neuf pays, accès aux magasins, aucune attribution, enquête fédérale"
+    },
+    {
+     "url": "https://cybersecuritynews.com/danfoss-refrigeration-controller-flaw/",
+     "media": "CybersecurityNews",
+     "titre": "Faille critique dans des contrôleurs Danfoss",
+     "date": "2026-11-26",
+     "note": "avis CISA du 24/11, faille exploitable sans identifiant"
+    },
+    {
+     "url": "https://cyber.gouv.fr/actualites/campagnes-de-d%C3%A9stabilisation-et-sabotage-men%C3%A9es-%C3%A0-lencontre-des-int%C3%A9r%C3%AAts-fran%C3%A7ais-par-la-r%C3%A9publique-islamique-diran/",
+     "media": "ANSSI / CERT-FR",
+     "titre": "Sabotages attribués à l'Iran",
+     "date": "2026-11-09",
+     "note": "700 sites, 15 départs de feu, unité Shahid Kaveh"
+    },
+    {
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/11/09/attaque-dinstallations-frigorifiques-liran-est-responsable-de-lattaque-contre-les-frigos-connectes-en-france-PO7FYI737BBR7EW7DJ6NERGSIM/",
+     "media": "La DH",
+     "titre": "L'Iran « responsable » selon Paris",
+     "date": "2026-11-09",
+     "note": "Barrot accuse les Gardiens, parquet de Paris, sanctions annoncées"
+    },
+    {
+     "url": "https://aljazeera.com/news/2026/11/10/france-summons-irans-ambassador-over-supermarket-fridge-sabotage",
+     "media": "Al Jazeera",
+     "titre": "Paris convoque l'ambassadeur d'Iran",
+     "date": "2026-11-10",
+     "note": "Barrot accuse l'Iran, première attaque de sabotage de cette ampleur"
+    },
+    {
+     "url": "https://www.cbsnews.com/news/france-iran-behind-refrigerator-freezer-hack-cyberattack/",
+     "media": "CBS News",
+     "titre": "Le parquet de Paris vise l'Iran",
+     "date": "2026-11-10",
+     "note": "farsi, adresses IP iraniennes, une vingtaine d'incendies"
+    },
+    {
+     "url": "https://www.touteleurope.eu/societe/cyberattaque-contre-des-frigos-la-justice-ouvre-une-enquete-visant-des-membres-d-un-groupe-iranien-la-france-demande-des-sanctions-europeennes/",
+     "media": "Toute l'Europe",
+     "titre": "Enquête sur un groupe iranien, sanctions demandées",
+     "date": "2026-11-10",
+     "note": "farsi, adresses IP en Iran, sanctions européennes"
+    },
+    {
+     "url": "https://www.presse-citron.net/piratage-des-frigos-dans-les-supermarches-la-france-presente-sa-riposte-elle-passera-par-lintermediaire-de-lunion-europeenne/",
+     "media": "Presse-Citron",
+     "titre": "La riposte française passera par l'UE",
+     "date": "2026-11-17",
+     "note": "ambassadeur d'Iran : aucune hostilité envers la France"
+    },
+    {
+     "url": "https://www.rtbf.be/article/frigos-de-supermarches-pirates-la-belgique-prend-tres-au-serieux-les-informations-des-autorites-francaises-citant-l-iran-11813514",
+     "media": "RTBF",
+     "titre": "La Belgique prend l'info française au sérieux",
+     "date": "2026-11-10",
+     "note": "Prévot : pas d'éléments pour attribuer à l'Iran"
+    },
+    {
+     "url": "https://www.bluewin.ch/fr/infos/monde/cyberattaque-contre-des-frigos-la-belgique-met-en-cause-l-iran-li.3671607",
+     "media": "Bluewin",
+     "titre": "La Belgique évoque une piste iranienne",
+     "date": "2026-11-12",
+     "note": "Quintin : indices sérieux ; Prévot : attribution prématurée"
+    },
+    {
+     "url": "https://icibeyrouth.com/articles/1344587/cyberattaque-contre-des-refrigerateurs-la-belgique-evoque-une-possible-implication-de-l-iran",
+     "media": "Ici Beyrouth",
+     "titre": "La Belgique évoque une implication possible",
+     "date": "2026-11-12",
+     "note": "Quintin : l'Iran pourrait potentiellement être à l'origine"
+    },
+    {
+     "url": "https://www.lalibre.be/economie/digital/2026/11/12/cyberattaque-sur-les-installations-frigorifiques-certains-indices-conduisent-a-des-liens-possibles-avec-liran-SRNKKGELG5C7FLSOQK4R6MDOXI/",
+     "media": "La Libre",
+     "titre": "Quintin, Prévot et la piste iranienne",
+     "date": "2026-11-12",
+     "note": "parquet fédéral, enquête prioritaire ; attribution officielle impossible"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6eq49zyx7p4o",
+     "media": "BBC News",
+     "titre": "Des frigos britanniques protégés en secret",
+     "date": "2026-11-20",
+     "note": "opération secrète britannique ; page non ouverte, titre relayé"
+    },
+    {
+     "url": "https://bmmagazine.co.uk/news/uk-fridge-hacks-secret-security-operation/",
+     "media": "Business Matters",
+     "titre": "Frigos britanniques sécurisés, selon la BBC",
+     "date": "2026-11-20",
+     "note": "dizaines de milliers de frigos, aucun piratage britannique avéré"
+    },
+    {
+     "url": "https://cybernews.com/security/united-kingdom-fridges-covert-cybersecurity-operation/",
+     "media": "Cybernews",
+     "titre": "Opération secrète pour protéger des frigos britanniques",
+     "date": "2026-11-20",
+     "note": "contrôleurs RDM, lien avec l'Europe non établi"
+    },
+    {
+     "url": "https://ia.acs.org.au/article/2026/routers--home-appliances-at-risk-after-fridge-hacks--warns-eu-.html",
+     "media": "ACS Information Age",
+     "titre": "L'ENISA alerte sur les appareils domestiques",
+     "date": "2026-11-12",
+     "note": "demain les routeurs, après-demain l'électroménager"
+    },
+    {
+     "url": "https://callmepower.be/fr/energie/actualites/frigos-pirates-piste-iranienne-appareils-connectes",
+     "media": "Callmepower",
+     "titre": "Piste iranienne évoquée, pas confirmée",
+     "date": "2026-11-16",
+     "note": "aucun frigo de particulier piraté ; conseils Test-Achats"
+    },
+    {
+     "url": "https://www.timesofisrael.com/france-says-it-expects-eu-to-issue-sanctions-on-iran-in-december-over-fridge-hack/",
+     "media": "Times of Israel",
+     "titre": "Paris attend des sanctions de l'UE en décembre",
+     "date": "2026-11-16",
+     "note": "Barrot espère des sanctions le 14 décembre"
+    },
+    {
+     "url": "https://www.yahoo.com/news/world/articles/eu-plans-sanctions-against-iran-173340268.html",
+     "media": "Yahoo Actualités",
+     "titre": "L'UE prépare des sanctions contre l'Iran",
+     "date": "2026-11-16",
+     "note": "Kallas : sanctions en préparation, pas encore adoptées"
+    },
+    {
+     "url": "https://youtu.be/RvpOzs6M3xM",
+     "media": "BBC News (YouTube)",
+     "titre": "L'opération secrète britannique pour protéger les frigos",
+     "date": "2026-11-20",
+     "note": "dizaines de milliers de frigos sécurisés, liens incertains",
+     "video": true
+    }
+   ],
+   "images": []
+  },
+  {
+   "rubrique": "actualites",
+   "titre": "O que faz bem aos jovens: primeiro, os amigos",
+   "langue": "pt",
+   "ia": [
+    {
+     "l": "I",
+     "n": "h"
+    },
+    {
+     "l": "P",
+     "n": "m"
+    },
+    {
+     "l": "A",
+     "n": "m"
+    },
+    {
+     "l": "V",
+     "n": "m"
+    },
+    {
+     "l": "E",
+     "n": "m"
+    },
+    {
+     "l": "T",
+     "n": "i"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.popsci.com/health/spending-in-person-time-with-friends-is-the-biggest-predictor-of-whether-college-students-flourish/",
+     "media": "Popular Science",
+     "titre": "Le temps passé avec des amis, premier facteur d'épanouissement des étudiants",
+     "date": "2026-10-26",
+     "note": "facteur principal, étude de 2026, formulation par association"
+    },
+    {
+     "url": "https://www.vidal.fr/actualites/38621-bien-etre-etudiant-le-temps-passe-avec-des-amis-compte-plus-que-le-sport-ou-le-sommeil.html",
+     "media": "Vidal (The Conversation)",
+     "titre": "Bien-être étudiant : les amis comptent plus que le sport",
+     "date": "2026-11-21",
+     "note": "79 246 étudiants, 51 aspects, obligations, sport et sommeil moins déterminants"
+    },
+    {
+     "url": "https://scholarbro.com/p/141274-what-matters-most-for-undergraduates-psychological-well-being-a-stru",
+     "media": "ScholarBro (Journal of American College Health)",
+     "titre": "Étude originale : prédicteurs du bien-être des étudiants (résumé, 09/2026)",
+     "date": "2026-09-01",
+     "note": "79 246 étudiants, étude transversale, trente prédicteurs, socialisation et obligations"
+    },
+    {
+     "url": "https://news.stthomas.edu/in-the-news-roxanne-prichard-on-sleep-loneliness-and-problematic-drinking-in-college-students/",
+     "media": "Université St. Thomas",
+     "titre": "Roxanne Prichard, professeure à St. Thomas",
+     "date": "2023-06-27",
+     "note": "fonction et université de Roxanne Prichard"
+    },
+    {
+     "url": "https://www.letudiant.fr/lifestyle/Sante-mutuelle-et-assurance/sante-mentale-87-des-jeunes-ressentent-une-pression-a-la-reussite-scolaire.html",
+     "media": "L'Étudiant",
+     "titre": "Mentalo : 87 % des jeunes sentent la pression scolaire",
+     "date": "2026-10-13",
+     "note": "baisse du bien-être, 87 %, filles et garçons, amis, écrans"
+    },
+    {
+     "url": "https://www.vidal.fr/actualites/38641-la-scolarite-premier-facteur-influencant-la-sante-mentale-des-jeunes-d-apres-une-etude-nationale-menee-aupres-des-11-24-ans.html",
+     "media": "Vidal (The Conversation)",
+     "titre": "La scolarité, premier facteur de la santé mentale des jeunes",
+     "date": "2026-11-24",
+     "note": "scolarité premier facteur, neuf jeunes sur dix sous pression"
+    },
+    {
+     "url": "https://www.enfancejeunesseinfos.fr/la-scolarite-premier-facteur-influencant-la-sante-mentale-des-jeunes-dapres-une-etude-nationale-menee-aupres-des-11-24-ans/",
+     "media": "Enfance Jeunesse Infos",
+     "titre": "Mentalo : la scolarité, premier facteur de santé mentale",
+     "date": "2026-11-25",
+     "note": "étude lancée en mai 2024, plus de 20 000 jeunes"
+    },
+    {
+     "url": "https://www.rtbf.be/article/c-est-le-desert-medical-absolu-les-soins-de-sante-mentale-pour-les-jeunes-sont-satures-quelles-pistes-de-solution-11815850",
+     "media": "RTBF",
+     "titre": "« Le désert médical absolu » : la santé mentale des jeunes saturée",
+     "date": "2026-11-18",
+     "note": "Erasme en février, une demande sur quatre, séances de groupe gratuites"
+    },
+    {
+     "url": "https://www.103ecoute.be/103-cest-quoi/",
+     "media": "103 Écoute",
+     "titre": "Le 103 : ligne gratuite pour enfants et ados",
+     "date": "2026-12-02",
+     "note": "gratuité, public, anonymat, ouvert tous les jours 10 h-minuit"
+    },
+    {
+     "url": "https://www.lavenir.net/actu/2026/01/29/le-service-decoute-103-soffre-une-nouvelle-identite-et-tire-la-sonnette-dalarme-les-appels-des-jeunes-sont-de-plus-en-plus-lourds-MUFHI7CHXFACTCUJQMFGCTRWZQ/",
+     "media": "L'Avenir",
+     "titre": "Le 103 change d'identité et alerte sur les appels lourds",
+     "date": "2026-01-29",
+     "note": "ligne gratuite pour les jeunes, ouverte de 10 h à minuit"
+    }
+   ],
+   "images": []
+  },
+  {
+   "rubrique": "sciences",
+   "titre": "LLM : des milliards de boutons pour deviner le mot suivant",
+   "langue": "fr",
+   "ia": [
+    {
+     "l": "I",
+     "n": "h"
+    },
+    {
+     "l": "P",
+     "n": "m"
+    },
+    {
+     "l": "A",
+     "n": "m"
+    },
+    {
+     "l": "V",
+     "n": "m"
+    },
+    {
+     "l": "E",
+     "n": "m"
+    },
+    {
+     "l": "D",
+     "n": "i"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.youtube.com/watch?v=Sjdvu4nHfDk",
+     "media": "Matthew Berman (YouTube)",
+     "titre": "Un chercheur d'Anthropic explique comment on fabrique les LLM",
+     "date": "2026-11-12",
+     "note": "boutons, mot suivant, dialogues, essais comparés à la moyenne",
+     "video": true
+    },
+    {
+     "url": "https://arxiv.org/pdf/2501.12948",
+     "media": "arXiv",
+     "titre": "DeepSeek-R1 : le raisonnement par apprentissage par renforcement",
+     "date": "2025-01-22",
+     "note": "671 milliards de paramètres, essais groupés comparés à la moyenne"
+    },
+    {
+     "url": "https://www.ibm.com/think/topics/deepseek",
+     "media": "IBM Think",
+     "titre": "DeepSeek : le point sur le phénomène",
+     "date": "2025-02-10",
+     "note": "671 milliards de paramètres pour la base de R1"
+    },
+    {
+     "url": "https://scientificamerican.com/article/secrets-of-chinese-ai-model-deepseek-revealed-in-landmark-paper",
+     "media": "Scientific American",
+     "titre": "Les secrets du modèle chinois DeepSeek",
+     "date": "2025-09-17",
+     "note": "R1 créé par essais et erreurs (renforcement)"
+    },
+    {
+     "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+     "media": "Anthropic",
+     "titre": "Tracer les pensées d'un grand modèle de langage",
+     "date": "2025-03-27",
+     "note": "on ne comprend pas la plupart de ce que font les modèles"
+    },
+    {
+     "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26571221/hallucination-dia",
+     "media": "Office québécois de la langue française",
+     "titre": "Hallucination d'IA",
+     "date": "2026-12-02",
+     "note": "le terme « hallucination »"
+    },
+    {
+     "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26543794/apprentissage-par-renforcement",
+     "media": "OQLF",
+     "titre": "Apprentissage par renforcement",
+     "date": "2026-04-01",
+     "note": "nom français de la dernière étape d'entraînement"
+    }
+   ],
+   "images": [
+    {
+     "legende": "Pour chaque mot possible, le modèle calcule une probabilité (valeurs d’un petit modèle, Qwen2.5-0.5B).",
+     "source": "illustration CdJ",
+     "licence": "CC BY-SA 4.0",
+     "fichier": "img/numeros/16/11-llm-1-mot-suivant.svg"
+    }
+   ]
+  },
+  {
+   "rubrique": "sciences",
+   "titre": "Quando a IA se põe a investigar",
+   "langue": "pt",
+   "ia": [
+    {
+     "l": "I",
+     "n": "h"
+    },
+    {
+     "l": "P",
+     "n": "m"
+    },
+    {
+     "l": "A",
+     "n": "m"
+    },
+    {
+     "l": "V",
+     "n": "m"
+    },
+    {
+     "l": "E",
+     "n": "m"
+    },
+    {
+     "l": "T",
+     "n": "i"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.lemonde.fr/sciences/article/2026/11/23/comment-les-laboratoires-francais-organisent-l-acces-de-leurs-chercheurs-a-l-ia_6814358_1650684.html",
+     "media": "Le Monde",
+     "titre": "Les labos français et l'accès à l'IA",
+     "date": "2026-11-23",
+     "note": "dérogation du CNRS, modèles ouverts installés sur le campus"
+    },
+    {
+     "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+     "media": "Google DeepMind",
+     "titre": "Annonce d'AlphaGenome 2",
+     "date": "2026-11-11",
+     "note": "ce que prédit AlphaGenome 2"
+    },
+    {
+     "url": "https://dataconomy.com/2026/11/12/google-deepmind-releases-alphagenome-2-to-study-disease/",
+     "media": "Dataconomy",
+     "titre": "AlphaGenome 2, pas un outil de diagnostic",
+     "date": "2026-11-12",
+     "note": "deux fois plus de mutations repérées, usage réservé à la recherche"
+    },
+    {
+     "url": "https://www.eweek.com/news/anthropic-claude-black-hole-physics-explained/",
+     "media": "eWeek",
+     "titre": "Claude et deux problèmes de trous noirs",
+     "date": "2026-11-20",
+     "note": "calcul de 2003 terminé, aucune application pratique"
+    },
+    {
+     "url": "https://kingy.ai/blog/openai-yang-mills-proof-mass-gap/",
+     "media": "Kingy.ai",
+     "titre": "La preuve Yang-Mills d'OpenAI",
+     "date": "2026-11-10",
+     "note": "groupe de David Gross, existence confirmée, reste ouvert"
+    },
+    {
+     "url": "https://www.journaldugeek.com/2026/10/11/claude-code-internaute-affirme-avoir-trouve-planete-dont-personne-soupconnait-lexistence-lenquete-archives-nasa-secoue-reddit/",
+     "media": "Journal du Geek",
+     "titre": "Un internaute et une planète",
+     "date": "2026-10-11",
+     "note": "un amateur en Espagne, annonce du 7 octobre"
+    },
+    {
+     "url": "https://cybernews.com/tech/claude-code-possible-exoplanet-found-in-nasa-data/",
+     "media": "Cybernews",
+     "titre": "Une planète dans les données de la NASA",
+     "date": "2026-10-01",
+     "note": "116 années-lumière, 3,18 jours, 1,4 fois la Terre"
+    },
+    {
+     "url": "https://www.neoteo.com/en/tess-schedules-a-follow-up-for-candidate-signals-around-tic-4206066",
+     "media": "NeoTeo",
+     "titre": "TESS programme un suivi",
+     "date": "2026-10-09",
+     "note": "nouvelle observation du 31 octobre au 26 novembre"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=U-RBNbr5TYA",
+     "media": "Cool Worlds (YouTube)",
+     "titre": "Claude détecte-t-il des exoplanètes ?",
+     "date": "2026-11-27",
+     "note": "Kipping, « candidat » et non planète",
+     "video": true
+    },
+    {
+     "url": "https://www.researchinformation.info/news/arxiv-imposes-submission-limits-amid-surge-in-ai-generated-papers/",
+     "media": "Research Information",
+     "titre": "arXiv limite les dépôts",
+     "date": "2026-10-02",
+     "note": "40 363 dépôts en septembre, 9 869 en 2016"
+    },
+    {
+     "url": "https://theregister.com/ai-and-ml/2026/10/02/arxiv-imposes-rate-limit-on-paper-submissions-to-stem-the-ai-slop-tide/5300899",
+     "media": "The Register",
+     "titre": "arXiv contre le remplissage par IA",
+     "date": "2026-10-02",
+     "note": "deux dépôts par mois, rôle de l'IA"
+    },
+    {
+     "url": "https://pasia.fr/actualites/cnrs-derogation-ia-generatives-chercheurs",
+     "media": "PASIA",
+     "titre": "La dérogation IA du CNRS",
+     "date": "2026-11-03",
+     "note": "dérogation du 3 novembre, usages ciblés"
+    },
+    {
+     "url": "https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/european-ai-science-strategy_en",
+     "media": "Commission européenne",
+     "titre": "Stratégie IA et science, RAISE",
+     "date": "2025-11-04",
+     "note": "RAISE, institut virtuel, 107 millions d'euros"
+    },
+    {
+     "url": "https://www.lalibre.be/belgique/enseignement/2026/05/05/comment-encadrer-lutilisation-des-outils-dia-dans-la-recherche-academique-7ZTKUKA3OFC25MMGAACY7X6YPI/",
+     "media": "La Libre",
+     "titre": "Le FNRS et l'IA dans la recherche",
+     "date": "2026-05-05",
+     "note": "déclarer l'IA, interdite aux évaluateurs"
+    },
+    {
+     "url": "https://pjfp.com/3blue1brown-ai-math-never-better-time/",
+     "media": "PJFP.com",
+     "titre": "3Blue1Brown : l'avenir des maths",
+     "date": "2026-10-16",
+     "note": "la preuve comme calcul, conseils aux étudiants"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=LKrwhjOI8Nc",
+     "media": "3Blue1Brown (YouTube)",
+     "titre": "Le meilleur moment pour faire des maths",
+     "date": "2026-10-16",
+     "note": "conseils de Grant Sanderson aux étudiants",
+     "video": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Cy7Wz6Z4TWU",
+     "media": "Two Minute Papers (YouTube)",
+     "titre": "AlphaGenome 2 expliqué",
+     "date": "2026-11-19",
+     "note": "les maladies génétiques ne sont pas résolues",
+     "video": true
+    }
+   ],
+   "images": []
+  },
+  {
+   "rubrique": "sciences",
+   "titre": "Riemann : prouvée par une machine, pas encore comprise",
+   "langue": "fr",
+   "ia": [
+    {
+     "l": "I",
+     "n": "h"
+    },
+    {
+     "l": "P",
+     "n": "m"
+    },
+    {
+     "l": "A",
+     "n": "m"
+    },
+    {
+     "l": "V",
+     "n": "m"
+    },
+    {
+     "l": "E",
+     "n": "m"
+    },
+    {
+     "l": "D",
+     "n": "i"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.lemonde.fr/sciences/article/2026/11/21/la-probable-resolution-de-l-hypothese-de-riemann-par-une-intelligence-artificielle-marque-une-bascule-pour-les-mathematiques_6813962_1650684.html",
+     "media": "Le Monde",
+     "titre": "L'hypothèse de Riemann résolue par une IA ?",
+     "date": "2026-11-21",
+     "note": "annonce d'Alpöge, Hilbert, prix Clay"
+    },
+    {
+     "url": "https://www.lemonde.fr/sciences/article/2026/11/22/mathematiques-et-ia-prenons-le-temps-de-comprendre_6814234_1650684.html",
+     "media": "Le Monde",
+     "titre": "Étienne Ghys : prenons le temps de comprendre",
+     "date": "2026-11-22",
+     "note": "André Weil, prouver n'est pas comprendre"
+    },
+    {
+     "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+     "media": "Lean FRO et Mathlib",
+     "titre": "La preuve vérifiée dans Lean",
+     "date": "2026-11-21",
+     "note": "énoncé et preuve certifiés, contrôles indépendants"
+    },
+    {
+     "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+     "media": "Université de Waterloo",
+     "titre": "Vérifications de la preuve Alpöge-Claude",
+     "date": "2026-11-21",
+     "note": "17 millions de lignes, version courte du 25/11"
+    },
+    {
+     "url": "https://maccus.fr/en/riemann-proof-76000-lines/",
+     "media": "MACCUS",
+     "titre": "Preuve réduite à 76 000 lignes",
+     "date": "2026-11-27",
+     "note": "version courte et sa vérification"
+    },
+    {
+     "url": "https://www.quantamagazine.org/update/169569/",
+     "media": "Quanta Magazine",
+     "titre": "Riemann : Alpöge, Lean et Masullo",
+     "date": "2026-11-24",
+     "note": "note de quatre pages, Conrad, preuve sans IA"
+    },
+    {
+     "url": "https://simonwillison.net/2026/nov/20/levent-alpoge",
+     "media": "Simon Willison",
+     "titre": "Extraits de la note d'Alpöge",
+     "date": "2026-11-20",
+     "note": "« Claude far outpaced me »"
+    },
+    {
+     "url": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
+     "media": "Simon Willison",
+     "titre": "Le billet de Ravi Vakil sur Masullo",
+     "date": "2026-11-20",
+     "note": "preuve de Masullo publiée le même jour, sans IA"
+    },
+    {
+     "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
+     "media": "TechCrunch",
+     "titre": "Une IA et un humain revendiquent Riemann",
+     "date": "2026-11-20",
+     "note": "Masullo postdoc à Stanford, projet de Vakil"
+    },
+    {
+     "url": "https://explainx.ai/blog/alessandro-masullo-grh-human-proof-claimed-vs-verified-november-2026",
+     "media": "explainx.ai",
+     "titre": "Masullo : preuve annoncée, pas vérifiée",
+     "date": "2026-11-21",
+     "note": "problèmes signalés avec des IA, Conrad"
+    },
+    {
+     "url": "https://next.ink/269118/hypothese-de-riemann-une-preuve-generee-par-ia-est-elle-utile-aux-mathematiciens/",
+     "media": "Next",
+     "titre": "Une preuve générée par IA, utile aux maths ?",
+     "date": "2026-11-24",
+     "note": "propos de Ghys, douze ans de Masullo"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/21/riemann-hypothesis-has-the-worlds-most-famous-maths-problem-been-cracked",
+     "media": "Al Jazeera",
+     "titre": "Riemann est-elle résolue ?",
+     "date": "2026-11-21",
+     "note": "Buzzard : on ne sait pas pourquoi c'est vrai"
+    },
+    {
+     "url": "https://www.parismatch.be/actualites/monde/2026/11/21/un-mathematicien-annonce-la-resolution-dun-des-plus-celebres-problemes-du-monde-avec-laide-de-lia-GGHK35QYOZB7VFLHTEKOIV2XSI/",
+     "media": "Paris Match Belgique (AFP)",
+     "titre": "Un mathématicien annonce résoudre Riemann avec l'IA",
+     "date": "2026-11-21",
+     "note": "Alpöge employé d'Anthropic, problème de 1859"
+    },
+    {
+     "url": "https://www.claymath.org/millennium-problems/rules/",
+     "media": "Clay Mathematics Institute",
+     "titre": "Règles des prix du millénaire",
+     "date": "2026-12-02",
+     "note": "publication, deux ans, acceptation générale"
+    },
+    {
+     "url": "https://www.resultsense.com/news/2026-12-02-clay-institute-riemann-prize-ai-proof/",
+     "media": "Resultsense (BBC)",
+     "titre": "Clay hésite à attribuer le prix",
+     "date": "2026-12-02",
+     "note": "Bridson : règles d'avant l'IA"
+    },
+    {
+     "url": "https://www.universiteitleiden.nl/en/news/2026/06/leiden-declaration-warns-ai-is-challenging-the-core-values-of-mathematics",
+     "media": "Université de Leyde",
+     "titre": "La déclaration de Leyde sur l'IA et les maths",
+     "date": "2026-06-02",
+     "note": "IA outil, responsabilité humaine, soutien de l'UMI"
+    },
+    {
+     "url": "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/2022/IMU_Fields22_Maynard_citation.pdf",
+     "media": "Union mathématique internationale",
+     "titre": "Médaille Fields 2022 : James Maynard",
+     "date": "2022-07-05",
+     "note": "Maynard lauréat de la médaille Fields"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=FMJrEzK1wz4",
+     "media": "Numberphile",
+     "titre": "« Personne n'était proche » : James Maynard",
+     "date": "2026-11-27",
+     "note": "Deligne, compréhension humaine, un an ou deux",
+     "video": true
+    },
+    {
+     "url": "https://www.uclouvain.be/fr/instituts-recherche/irmp/charles-de-la-vallee-poussin",
+     "media": "UCLouvain",
+     "titre": "Charles de la Vallée Poussin",
+     "date": "2026-12-02",
+     "note": "théorème des nombres premiers en 1896, avec Hadamard"
+    },
+    {
+     "url": "https://www.numdam.org/item/PMIHES_1974__43__273_0/",
+     "media": "Numdam (IHÉS)",
+     "titre": "Deligne, La conjecture de Weil",
+     "note": "preuve de Deligne en 1974"
+    },
+    {
+     "url": "https://arxiv.org/pdf/2511.20059",
+     "media": "arXiv",
+     "titre": "Les zéros de zêta sur la ligne",
+     "date": "2025-11-25",
+     "note": "plus de 12 000 milliards de zéros vérifiés"
+    },
+    {
+     "url": "https://retractionwatch.com/?p=136176",
+     "media": "Retraction Watch",
+     "titre": "OpenAI retire trois prépublications",
+     "date": "2026-10-08",
+     "note": "erreur de signe, octobre 2026"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=sD0NjbwqlYw",
+     "media": "3Blue1Brown",
+     "titre": "Qu'est-ce que l'hypothèse de Riemann ?",
+     "date": "2016-12-09",
+     "note": "explication en images de la fonction zêta",
+     "video": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
+     "media": "Two Minute Papers",
+     "titre": "Le problème de la preuve de Claude",
+     "date": "2026-11-25",
+     "note": "aucun humain n'a compris toute la preuve",
+     "video": true
+    },
+    {
+     "url": "https://www.claymath.org/news/millennium-prize-problems-update/",
+     "media": "Clay Mathematics Institute",
+     "titre": "Point sur les problèmes du millénaire",
+     "date": "2026-12-04",
+     "note": "le prix exige une compréhension humaine rigoureuse"
+    },
+    {
+     "url": "https://terrytao.wordpress.com/",
+     "media": "Terence Tao (blog)",
+     "titre": "Le « défi de la compréhension »",
+     "date": "2026-12-04",
+     "note": "concours lancé par Tao, début en janvier 2027"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lean_(proof_assistant)",
+     "media": "Wikipédia",
+     "titre": "Lean (assistant de preuve)",
+     "date": "2026-12-07",
+     "note": "Lean créé en 2013, Mathlib en 2017"
+    }
+   ],
+   "images": [
+    {
+     "legende": "Les zéros « intéressants » de la fonction zêta : Riemann suppose qu’ils sont tous sur la ligne (schéma simplifié, pas à l’échelle).",
+     "source": "illustration CdJ d'après les valeurs connues des dix premiers zéros",
+     "licence": "CC BY-SA 4.0",
+     "fichier": "img/numeros/16/13-riemann-1-zeros-ligne.svg"
+    }
+   ]
+  },
+  {
+   "rubrique": "sciences",
+   "titre": "A divisão sem a tabuada",
+   "langue": "pt",
+   "ia": [
+    {
+     "l": "D",
+     "n": "i"
+    }
+   ],
+   "sources": [],
+   "images": [
+    {
+     "legende": "345 ÷ 12: subtraem-se pela ordem 1, 2, 3 os dobros do divisor; os números riscados não servem",
+     "source": "illustration CdJ d’après la tabela d’un lecteur",
+     "licence": "CC BY-SA 4.0",
+     "fichier": "img/numeros/16/18-divisao-tabuada-2-tabela.svg"
+    }
+   ]
+  },
+  {
+   "rubrique": "sciences",
+   "titre": "Charleroi, capitale européenne des satellites",
+   "langue": "fr",
+   "ia": [
+    {
+     "l": "I",
+     "n": "h"
+    },
+    {
+     "l": "P",
+     "n": "m"
+    },
+    {
+     "l": "A",
+     "n": "m"
+    },
+    {
+     "l": "V",
+     "n": "m"
+    },
+    {
+     "l": "E",
+     "n": "m"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://dailyscience.be/25/11/2026/39929/",
+     "media": "Daily Science",
+     "titre": "Charleroi, usine de satellites (page inaccessible, non vérifiée)",
+     "date": "2026-11-25",
+     "note": "inauguration, usine Aerospacelab, voiture/série (à contrôler)"
+    },
+    {
+     "url": "https://fr.euronews.com/2026/11/25/belgique-le-roi-philippe-inaugure-a-charleroi-la-plus-grande-usine-de-satellites-de-lue-en",
+     "media": "Euronews",
+     "titre": "Le roi inaugure l'usine de satellites",
+     "date": "2026-11-25",
+     "note": "inauguration, 20 000 m², 500 satellites par an, 264 sur 348"
+    },
+    {
+     "url": "https://fr.euronews.com/2026/11/25/belgique-philippe-inaugure-la-plus-grande-usine-de-satellites-deurope-a-charleroi",
+     "media": "Euronews",
+     "titre": "Philippe inaugure la plus grande usine",
+     "date": "2026-11-25",
+     "note": "Starlink, fiabilité des États-Unis, souveraineté spatiale"
+    },
+    {
+     "url": "https://www.aerospacelab.com/blog/press-releases-1/aerospacelab-awarded-2-4-billion-landmark-contract-to-build-264-leo-satellites-for-iris2-38",
+     "media": "Aerospacelab",
+     "titre": "Contrat de 2,4 milliards pour Iris² (redirigé vers ectro.space, inaccessible)",
+     "date": "2026-09-10",
+     "note": "contrat 2,4 milliards, 264 satellites (confirmé par Reuters)"
+    },
+    {
+     "url": "https://live.euronext.com/fr/node/12909467",
+     "media": "Reuters via Euronext",
+     "titre": "Aerospacelab, contrat Iris² 2,4 milliards",
+     "date": "2026-09-10",
+     "note": "2,4 milliards d'euros, 264 satellites sur 348"
+    },
+    {
+     "url": "https://www.rtbf.be/article/feu-vert-pour-la-construction-d-une-mega-usine-de-satellites-a-charleroi-11141872",
+     "media": "RTBF",
+     "titre": "Feu vert pour la méga-usine de Charleroi",
+     "date": "2023-01-25",
+     "note": "usine à Marcinelle, ancien site des ACEC"
+    },
+    {
+     "url": "https://www.lagazettefrance.fr/article/belgique-inauguration-de-la-plus-grande-usine-de-satellites-en-europe",
+     "media": "AFP via La Gazette France",
+     "titre": "Inauguration de la plus grande usine d'Europe",
+     "date": "2026-11-24",
+     "note": "date du 24 novembre, Marcinelle, production fin 2028"
+    },
+    {
+     "url": "https://www.parismatch.be/actualites/people-belgique/2026/11/24/le-roi-philippe-inaugure-la-megafactory-de-satellites-dectro-a-charleroi-photos-JOGVYPP67RFKPBUNYXTQE3QTHA/",
+     "media": "Paris Match Belgique",
+     "titre": "Le roi inaugure la megafactory d'Ectro",
+     "date": "2026-11-24",
+     "note": "20 000 m², janvier-février, nom Ectro dès le 30 novembre"
+    },
+    {
+     "url": "https://www.forbes.be/fr/aerospacelab-ectro-megafactory-satellites-charleroi/",
+     "media": "Forbes Belgique",
+     "titre": "Aerospacelab devient Ectro, megafactory",
+     "date": "2026-11-24",
+     "note": "fondation en 2018, renommage Ectro, coût 100 millions"
+    },
+    {
+     "url": "https://defence-industry-space.ec.europa.eu/european-union-accelerating-and-reinforcing-iris2-2026-08-07_en",
+     "media": "Commission européenne",
+     "titre": "IRIS² accéléré et renforcé",
+     "date": "2026-08-07",
+     "note": "348 satellites (330 LEO, 18 MEO), lancements 2029"
+    },
+    {
+     "url": "https://esut.de/2026/09/meldungen/74795/aerospacelab-megafactory-iris%c2%b2/",
+     "media": "ESUT",
+     "titre": "Aerospacelab Megafactory IRIS²",
+     "date": "2026-09-10",
+     "note": "production en série, 330 en orbite basse et 18 en moyenne"
+    },
+    {
+     "url": "https://www.brusselstimes.com/2312132/charleroi-based-firm-wins-e2-4-billion-contract-to-build-eu-satellite-platforms",
+     "media": "Brussels Times",
+     "titre": "Contrat de 2,4 milliards, plates-formes Iris²",
+     "date": "2026-09-10",
+     "note": "264 plates-formes en orbite basse ; erreur 368 signalée"
+    },
+    {
+     "url": "https://satnews.com/2026/09/21/aerospacelab-reaches-profitability-ahead-of-booking-2-75-billion-iris%C2%B2-satellite-contract/",
+     "media": "SatNews",
+     "titre": "Aerospacelab rentable, contrat Iris²",
+     "date": "2026-09-21",
+     "note": "contrat 2,4 milliards, achèvement de l'usine en 2027"
+    },
+    {
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/03/17/starlink-a-franchi-le-seuil-de-10000-satellites-en-orbite-FC3TDCOOQRHEDJAXXEXNUMLU5Q/",
+     "media": "DH",
+     "titre": "Starlink franchit les 10 000 satellites",
+     "date": "2026-03-17",
+     "note": "Starlink domine : 10 003 satellites contre 651 pour OneWeb"
+    },
+    {
+     "url": "https://nos.nl/l/2560472",
+     "media": "NOS",
+     "titre": "Plus de satellites européens, attente de lanceur",
+     "date": "2025-03-20",
+     "note": "l'Europe manque de fusées ; SpaceX / Falcon 9"
+    }
+   ],
+   "images": [
+    {
+     "legende": "L’usine de satellites d’Ectro à Marcinelle, en avril 2026",
+     "source": "https://commons.wikimedia.org/wiki/File:Charleroi_-_Aerospacelab%27s_satellite_Megafactory_-_2026-04-21_-_07.jpg (Jmh2o)",
+     "licence": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "rubrique": "sciences",
+   "titre": "Santa Maria, a ilha que quer lançar foguetões",
+   "langue": "pt",
+   "ia": [
+    {
+     "l": "I",
+     "n": "h"
+    },
+    {
+     "l": "P",
+     "n": "m"
+    },
+    {
+     "l": "A",
+     "n": "m"
+    },
+    {
+     "l": "V",
+     "n": "m"
+    },
+    {
+     "l": "E",
+     "n": "m"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://observador.pt/2026/11/16/atlantic-spaceport-consortium-pede-licenca-para-lancar-foguetao-sul-coreano-nos-acores-primeiro-voo-orbital-previsto-para-o-final-de-2027/",
+     "media": "Observador",
+     "titre": "ASC pede licença, voo orbital fim 2027",
+     "date": "2026-11-16",
+     "note": "demande à l'ANACOM, HANBIT-Nano, 90 dias úteis, segunda metade de 2027"
+    },
+    {
+     "url": "https://observador.pt/especiais/uma-ilha-dois-portos-espaciais-forca-aerea-vai-construir-base-para-lancar-foguetoes-em-santa-maria-sob-criticas-de-concorrencia-desleal/",
+     "media": "Observador",
+     "titre": "Uma ilha, dois portos espaciais",
+     "date": "2026-11-19",
+     "note": "base de la Força Aérea, citation de Bruno Carvalho, Malbusca"
+    },
+    {
+     "url": "https://newspaceeconomy.ca/2026/11/24/asc-innospace-malbusca-orbital-launch-application-2027/",
+     "media": "New Space Economy",
+     "titre": "ASC et INNOSPACE : demande de licence",
+     "date": "2026-11-24",
+     "note": "demande du 16/11, 90 jours ouvrés, 90 kg, 2T 2027"
+    },
+    {
+     "url": "https://eco.sapo.pt/2025/08/13/ilha-de-santa-maria-vai-ter-o-primeiro-centro-de-lancamento-espacial-de-portugal/",
+     "media": "ECO",
+     "titre": "Santa Maria terá o primeiro centro de lançamento",
+     "date": "2025-08-13",
+     "note": "première licence, consortium de deux entreprises portugaises"
+    },
+    {
+     "url": "https://www.portugalglobal.pt/en/news/2025/august/portugal-licenses-first-spaceport-in-santa-maria-azores",
+     "media": "Portugal Global",
+     "titre": "Portugal licenses first spaceport",
+     "date": "2025-08-14",
+     "note": "première licence de port spatial délivrée par ANACOM"
+    },
+    {
+     "url": "https://www.seoulz.com/news/innospace-atlantic-spaceport-seek-portuguese-license-2027-hanbit-nano",
+     "media": "Seoulz",
+     "titre": "INNOSPACE et ASC demandent une licence",
+     "date": "2026-11-19",
+     "note": "90 kg, 500 km, 90 jours ouvrés, 2T 2027"
+    },
+    {
+     "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Boost/Isar_Aerospace_achieves_first_launch_to_orbit_from_continental_Europe",
+     "media": "ESA",
+     "titre": "Isar Aerospace : première orbite depuis l'Europe continentale",
+     "date": "2026-09-05",
+     "note": "Spectrum en orbite depuis Andøya, Norvège"
+    },
+    {
+     "url": "https://www.rtp.pt/noticias/pais/a-ilha-do-espaco_i1719446",
+     "media": "RTP",
+     "titre": "A Ilha do Espaço",
+     "date": "2026-02-24",
+     "note": "calendrier antérieur : Hanbit-Nano fin 2026"
+    },
+    {
+     "url": "https://www.theportugalnews.com/news/2026-01-08/south-koreans-choose-portugal-for-rocket-launch/942066",
+     "media": "The Portugal News",
+     "titre": "South Koreans choose Portugal",
+     "date": "2026-01-08",
+     "note": "premier vol attendu fin 2026 (calendrier antérieur)"
+    },
+    {
+     "url": "https://observador.pt/opiniao/era-uma-vez-o-espaco/",
+     "media": "Observador",
+     "titre": "Era uma vez o espaço",
+     "date": "2025-08-21",
+     "note": "lancement de test de 2024, environ cinq kilomètres"
+    },
+    {
+     "url": "https://www.dn.pt/sociedade/santa-maria-a-ilha-dourada",
+     "media": "Diário de Notícias",
+     "titre": "Santa Maria, a Ilha Dourada",
+     "date": "2024-03-25",
+     "note": "Santa Maria, île géologiquement la plus ancienne de l'archipel"
+    },
+    {
+     "url": "https://eco.sapo.pt/2026/09/08/sucesso-da-isar-torna-urgente-porto-espacial-em-santa-maria/",
+     "media": "ECO",
+     "titre": "Sucesso da Isar torna urgente porto espacial",
+     "date": "2026-09-08",
+     "note": "Norvège concurrente pour orbites polaires, Portugal orbites inclinées"
+    },
+    {
+     "url": "https://www.esa.int/Our_Activities/Operations/Estrack/Santa_Maria_station",
+     "media": "ESA",
+     "titre": "Station de Santa Maria",
+     "date": "2026-12-09",
+     "note": "île à environ 1 500 km de Lisbonne"
+    }
+   ],
+   "images": [
+    {
+     "legende": "A Maia, na costa de Santa Maria, nos Açores",
+     "source": "https://commons.wikimedia.org/wiki/File:Maia,_Santa_Maria,_Azores,_Portugal_(PPL1-Corrected)_julesvernex2.jpg (Jules Verne Times Two)",
+     "licence": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "rubrique": "sciences",
+   "titre": "Terras raras: nem terras, nem raras",
+   "langue": "pt",
+   "ia": [
+    {
+     "l": "I",
+     "n": "h"
+    },
+    {
+     "l": "P",
+     "n": "m"
+    },
+    {
+     "l": "A",
+     "n": "m"
+    },
+    {
+     "l": "V",
+     "n": "m"
+    },
+    {
+     "l": "E",
+     "n": "m"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.youtube.com/watch?v=FcGvvQxFvcY",
+     "media": "Ciência Todo Dia (YouTube)",
+     "titre": "Por que as terras raras não são tão raras?",
+     "date": "2026-11-25",
+     "note": "nom, abondance, séparation, conclusion du vidéo (non lue)",
+     "video": true
+    },
+    {
+     "url": "https://theconversation.com/les-terres-rares-ne-sont-ni-rares-ni-meme-des-terres-alors-quest-ce-que-cest-288663",
+     "media": "The Conversation",
+     "titre": "Les terres rares ne sont ni rares ni des terres",
+     "date": "2026-11-18",
+     "note": "17 éléments et part de la Chine"
+    },
+    {
+     "url": "https://www.iea.org/reports/rare-earth-elements",
+     "media": "AIE",
+     "titre": "Rare earth elements",
+     "note": "Chine : extraction 60 %, raffinage 91 %"
+    },
+    {
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
+     "media": "S&P Global",
+     "titre": "China extends rare earth export suspension",
+     "date": "2026-11-09",
+     "note": "suspension prolongée jusqu'au 10 janvier 2027 ; contrôles d'avril 2025 en vigueur"
+    },
+    {
+     "url": "https://www.consilium.europa.eu/pt/infographics/critical-raw-materials/",
+     "media": "Conseil de l'UE",
+     "titre": "Matérias-primas críticas (infografia)",
+     "note": "objectifs 2030 du règlement (page non lue par l'agent)"
+    },
+    {
+     "url": "https://www.gov.br/anm/pt-br/assuntos/economia-mineral/publicacoes/sumario-mineral/sumario-mineral-brasileiro-2026/terras-raras-versao-final.pdf",
+     "media": "ANM Brasil",
+     "titre": "Sumário Mineral 2026, terras raras",
+     "date": "2026-01-01",
+     "note": "Brésil 2e réserve (15,2 %) ; production 325,8 t en 2025"
+    },
+    {
+     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+     "media": "USGS",
+     "titre": "Mineral Commodity Summaries 2026, rare earths",
+     "date": "2026-01-01",
+     "note": "production 2025 : Chine 270 000 t, Brésil 2 000 t"
+    },
+    {
+     "url": "https://www.cnrs.fr/sites/default/files/page/2025-11/R%C3%A9sume_Terres_rares_2025.pdf",
+     "media": "CNRS",
+     "titre": "Résumé expertise Terres rares 2025",
+     "date": "2025-11-01",
+     "note": "17 métaux ; Chine 70 %, 90 % ; recyclage"
+    },
+    {
+     "url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2025/779220/EPRS_ATA%282025%29779220_EN.pdf",
+     "media": "Parlement européen (EPRS)",
+     "titre": "Terres rares : dépendance de l'UE",
+     "date": "2025-11-01",
+     "note": "l'UE tire de Chine toutes ses terres rares lourdes"
+    },
+    {
+     "url": "https://circulareconomy.europa.eu/platform/sites/default/files/2026-07/REEPRODUCE%20policy%20paper_0726.pdf",
+     "media": "Plateforme européenne économie circulaire",
+     "titre": "REEPRODUCE, policy paper",
+     "date": "2026-07-01",
+     "note": "CRMA 2030 : 65 %, 25 % ; recyclage < 1 %"
+    },
+    {
+     "url": "https://pillsburylaw.com/en/news-and-insights/china-suspends-export-controls-certain-critical-minerals-related-items.html",
+     "media": "Pillsbury",
+     "titre": "China suspends export controls on critical minerals",
+     "date": "2025-11-10",
+     "note": "contrôles d'octobre 2025 suspendus ; contrôles d'avril 2025 en vigueur"
+    },
+    {
+     "url": "https://www.thomsonreuters.com/en-us/help/onesource-global-trade/regulatory-insights/2026/november-9th/china-extends-rare-earth-export-controls-2027",
+     "media": "Thomson Reuters",
+     "titre": "China extends rare earth export controls to 2027",
+     "date": "2026-11-09",
+     "note": "prolongation annoncée le 9/11/2026 jusqu'au 10/01/2027 ; annonce 18 maintenue"
+    },
+    {
+     "url": "https://euronews.com/my-europe/2026/02/02/eus-climate-goals-at-risk-without-chinas-critical-raw-materials-eu-auditors-warn",
+     "media": "Euronews",
+     "titre": "Objectifs climatiques de l'UE et matières premières chinoises",
+     "date": "2026-02-02",
+     "note": "dépendance européenne ; licences chinoises : 19 approuvées sur 141"
+    },
+    {
+     "url": "https://www.pbs.org/newshour/science/chinas-trade-halt-on-rare-earth",
+     "media": "PBS NewsHour",
+     "titre": "China's trade halt on rare earth",
+     "date": "2010-09-27",
+     "note": "incident Chine-Japon 2010 ; démenti du ministère chinois"
+    },
+    {
+     "url": "https://www.solvay.com/en/press-release/solvay-advances-european-rare-earths-production-through-capacity-expansion",
+     "media": "Solvay",
+     "titre": "Capacity expansion rare earths",
+     "date": "2025-04-08",
+     "note": "plus grande usine hors Chine capable de séparer toutes les terres rares"
+    },
+    {
+     "url": "https://autotechinsight.spglobal.com/news/5277292/solvay-leads-europes-move-toward-rare-earth-self-sufficiency",
+     "media": "S&P Global Mobility",
+     "titre": "Solvay leads Europe's move toward rare earth self-sufficiency",
+     "date": "2024-08-05",
+     "note": "La Rochelle seule en Europe pour terres rares légères et lourdes"
+    },
+    {
+     "url": "https://pubs.usgs.gov/fs/2002/fs087-02/",
+     "media": "USGS",
+     "titre": "Rare Earth Elements fact sheet",
+     "date": "2002-01-01",
+     "note": "abondance comparable aux métaux courants ; nom « historical misnomer »"
+    },
+    {
+     "url": "https://www.usgs.gov/media/images/rare-earth-oxides",
+     "media": "USGS",
+     "titre": "Rare earth oxides (photo, USDA ARS)",
+     "date": "2005-06-01",
+     "note": "image des oxydes, domaine public, crédit Peggy Greb"
+    },
+    {
+     "url": "https://www.britannica.com/science/rare-earth-element",
+     "media": "Britannica",
+     "titre": "Terres rares",
+     "date": "2026-12-09",
+     "note": "« terres » désignait les oxydes ; minerais jugés rares"
+    }
+   ],
+   "images": [
+    {
+     "legende": "Óxidos de terras raras: praseodímio, cério, lantânio, neodímio, samário e gadolínio",
+     "source": "https://commons.wikimedia.org/wiki/File:Rareearthoxides.jpg (Peggy Greb, USDA ARS)",
+     "licence": "domaine public"
+    }
+   ]
+  },
+  {
+   "rubrique": "sciences",
+   "titre": "Brèves animales",
+   "langue": "fr",
+   "ia": [
+    {
+     "l": "I",
+     "n": "h"
+    },
+    {
+     "l": "P",
+     "n": "m"
+    },
+    {
+     "l": "A",
+     "n": "m"
+    },
+    {
+     "l": "V",
+     "n": "m"
+    },
+    {
+     "l": "E",
+     "n": "m"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.science.org/content/article/tiny-tracking-device-documents-record-breaking-hummingbird-journey",
+     "media": "Science",
+     "titre": "Une balise minuscule suit un colibri record",
+     "date": "2026-11-24",
+     "note": "voyage record de l'Alabama à l'Alaska"
+    },
+    {
+     "url": "https://www.sciencealert.com/?p=230450",
+     "media": "ScienceAlert",
+     "titre": "Colibri: record de migration avec une balise solaire",
+     "date": "2026-11-27",
+     "note": "6 526 km cumulés, balise 0,06 g, Bluetooth, revue Ecology and Evolution"
+    },
+    {
+     "url": "https://theconversation.com/cet-animal-est-depourvu-de-neurones-et-de-muscles-mais-il-peut-tout-de-meme-se-deplacer-decouvrez-trichoplax-291902",
+     "media": "The Conversation",
+     "titre": "Trichoplax, sans neurones ni muscles, se déplace",
+     "date": "2026-11-29",
+     "note": "1 à 2 mm, cils, réorientation en moins de 30 s, calcium"
+    },
+    {
+     "url": "https://www.ibdm.univ-amu.fr/move-that-body/",
+     "media": "IBDM Marseille",
+     "titre": "Comment Trichoplax réoriente ses cils",
+     "date": "2026-12-09",
+     "note": "équipe marseillaise, calcium qui entre dans les cellules"
+    },
+    {
+     "url": "https://www.biorxiv.org/content/10.1101/2025.08.22.671430.full.pdf",
+     "media": "bioRxiv",
+     "titre": "Réorientation rapide des corps basaux dépendante du calcium (Trichoplax)",
+     "date": "2025-08-22",
+     "note": "deux couches de cellules, moins de 30 secondes, calcium nécessaire"
+    },
+    {
+     "url": "https://www.techno-science.net/en/news/without-muscles-or-brain-this-animal-still-coordinates-its-movements-to-move-forward-28873",
+     "media": "Techno-Science (CNRS INSB)",
+     "titre": "Sans muscles ni cerveau, il coordonne ses mouvements",
+     "date": "2026-06-12",
+     "note": "« quelques secondes », l'une des plus anciennes stratégies de locomotion"
+    },
+    {
+     "url": "https://gizmodo.com/scientists-finally-found-a-way-to-track-hummingbirds-and-one-just-broke-a-migration-record-2000844838",
+     "media": "Gizmodo",
+     "titre": "Un colibri bat le record de migration suivie",
+     "date": "2026-11-24",
+     "note": "départ d'Alabama, trajet par le Mexique, balise de 0,06 g"
+    },
+    {
+     "url": "https://www.sciencenewstoday.org/this-tiny-hummingbird-flew-4055-miles-from-alabama-to-alaska-in-just-38-days",
+     "media": "Science News Today",
+     "titre": "Un colibri a volé 6 526 km en 38 jours",
+     "date": "2026-11-25",
+     "note": "6 526 km, 38 jours, 23 784 points de localisation"
+    },
+    {
+     "url": "https://www.fs.usda.gov/wildflowers/pollinators/pollinator-of-the-month/RufousHummingbird.shtml",
+     "media": "USDA Forest Service",
+     "titre": "Colibri roux, pollinisateur du mois",
+     "date": "2026-12-03",
+     "note": "colibri roux : trois à quatre grammes"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Trichoplax_mic.jpg",
+     "media": "Wikimedia Commons",
+     "titre": "Trichoplax adhaerens au microscope",
+     "date": "2006-05-03",
+     "note": "image libre (Oliver Voigt, CC BY-SA 2.0 DE) pour la brève Trichoplax"
+    },
+    {
+     "url": "https://www.audubon.org/field-guide/bird/rufous-hummingbird",
+     "media": "Audubon",
+     "titre": "Le colibri roux",
+     "date": "2026-12-09",
+     "note": "reproduction jusqu'en Alaska, poids de quelques grammes"
+    }
+   ],
+   "images": [
+    {
+     "legende": "Un colibri roux mâle",
+     "source": "https://commons.wikimedia.org/wiki/File:Rufous_Hummingbird,_male_01.jpg (VJAnderson)",
+     "licence": "CC BY-SA 4.0"
+    },
+    {
+     "legende": "Trichoplax au microscope",
+     "source": "https://commons.wikimedia.org/wiki/File:Trichoplax_mic.jpg (Oliver Voigt)",
+     "licence": "CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "rubrique": "culture",
+   "titre": "Miracle en Alabama",
+   "langue": "fr",
+   "ia": [
+    {
+     "l": "V",
+     "n": "m"
+    },
+    {
+     "l": "R",
+     "n": "m"
+    },
+    {
+     "l": "O",
+     "n": "i"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://catalog.afi.com/Catalog/moviedetails/23284",
+     "media": "AFI Catalog",
+     "titre": "The Miracle Worker (1962)",
+     "date": "2026-12-03",
+     "note": "film de 1962, noir et blanc, Oscars de Bancroft et Duke"
+    },
+    {
+     "url": "https://afb.org/node/13111",
+     "media": "American Foundation for the Blind",
+     "titre": "Chronologie d'Helen Keller",
+     "date": "2026-12-03",
+     "note": "Anne Sullivan envoyée de l'institution Perkins, à Boston"
+    },
+    {
+     "url": "https://www.britannica.com/biography/Anne-Sullivan",
+     "media": "Britannica",
+     "titre": "Anne Sullivan",
+     "date": "2026-12-03",
+     "note": "née dans le Massachusetts, malvoyante, alphabet manuel, arrivée en 1887"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Miracle_Worker_(1962_film)",
+     "media": "Wikipedia",
+     "titre": "The Miracle Worker (film, 1962)",
+     "date": "2026-12-03",
+     "note": "adapté de la pièce de Gibson de 1959"
+    },
+    {
+     "url": "https://www.britannica.com/biography/Helen-Keller",
+     "media": "Britannica",
+     "titre": "Helen Keller",
+     "date": "2026-12-03",
+     "note": "maladie à 19 mois, autobiographie de 1903"
+    }
+   ],
+   "images": []
+  },
+  {
+   "rubrique": "culture",
+   "titre": "Ceux qui partent d’Omelas",
+   "langue": "fr",
+   "ia": [
+    {
+     "l": "O",
+     "n": "i"
+    }
+   ],
+   "sources": [],
+   "images": []
+  },
+  {
+   "rubrique": "culture",
+   "titre": "Absolu",
+   "langue": "fr",
+   "ia": [
+    {
+     "l": "O",
+     "n": "i"
+    }
+   ],
+   "sources": [],
+   "images": []
+  },
+  {
+   "rubrique": "culture",
+   "titre": "High School Radical",
+   "langue": "fr",
+   "ia": null,
+   "sources": [],
+   "images": []
+  },
+  {
+   "rubrique": "culture",
+   "titre": "Recette de pâte à pizza sans gluten",
+   "langue": "fr",
+   "ia": null,
+   "sources": [],
+   "images": []
+  },
+  {
+   "rubrique": "chroniques",
+   "titre": "Concert Orelsan",
+   "langue": "fr",
+   "ia": [
+    {
+     "l": "I",
+     "n": "h"
+    },
+    {
+     "l": "P",
+     "n": "h"
+    },
+    {
+     "l": "O",
+     "n": "i"
+    }
+   ],
+   "sources": [],
+   "images": []
+  },
+  {
+   "rubrique": "chroniques",
+   "titre": "Stage de dépaysement",
+   "langue": "fr",
+   "ia": [
+    {
+     "l": "O",
+     "n": "i"
+    }
+   ],
+   "sources": [],
+   "images": []
+  },
+  {
+   "rubrique": "chroniques",
+   "titre": "Ma semaine Taton",
+   "langue": "fr",
+   "ia": [
+    {
+     "l": "R",
+     "n": "i"
+    },
+    {
+     "l": "O",
+     "n": "i"
+    }
+   ],
+   "sources": [],
+   "images": []
+  },
+  {
+   "rubrique": "chroniques",
+   "titre": "Bootcamp Data Science & AI",
+   "langue": "pt",
+   "ia": [
+    {
+     "l": "O",
+     "n": "i"
+    }
+   ],
+   "sources": [],
+   "images": []
+  },
+  {
+   "rubrique": "chroniques",
+   "titre": "Lieux mentaux : mon premier lieu sûr",
+   "langue": "fr",
+   "ia": [
+    {
+     "l": "O",
+     "n": "i"
+    },
+    {
+     "l": "T",
+     "n": "i"
+    }
+   ],
+   "sources": [],
+   "images": []
+  },
+  {
+   "rubrique": "chroniques",
+   "titre": "Mon exposé sur L’Égypte",
+   "langue": "fr",
+   "ia": [
+    {
+     "l": "O",
+     "n": "i"
+    }
+   ],
+   "sources": [],
+   "images": []
+  }
+ ],
+ "jeux": {
+  "sudoku": {
+   "grille": [
+    [
+     8,
+     1,
+     0,
+     7,
+     0,
+     0,
+     9,
+     0,
+     4
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     6,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     9,
+     0,
+     7,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     9,
+     0,
+     0,
+     0,
+     3,
+     5,
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     1
+    ],
+    [
+     9,
+     0,
+     0,
+     6,
+     7,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "solution": [
+    [
+     8,
+     1,
+     5,
+     7,
+     6,
+     2,
+     9,
+     3,
+     4
+    ],
+    [
+     6,
+     2,
+     4,
+     3,
+     8,
+     9,
+     1,
+     5,
+     7
+    ],
+    [
+     3,
+     7,
+     9,
+     5,
+     4,
+     1,
+     8,
+     6,
+     2
+    ],
+    [
+     1,
+     5,
+     3,
+     4,
+     9,
+     6,
+     7,
+     2,
+     8
+    ],
+    [
+     2,
+     8,
+     6,
+     1,
+     5,
+     7,
+     3,
+     4,
+     9
+    ],
+    [
+     4,
+     9,
+     7,
+     8,
+     2,
+     3,
+     5,
+     1,
+     6
+    ],
+    [
+     7,
+     4,
+     8,
+     2,
+     1,
+     5,
+     6,
+     9,
+     3
+    ],
+    [
+     5,
+     6,
+     2,
+     9,
+     3,
+     8,
+     4,
+     7,
+     1
+    ],
+    [
+     9,
+     3,
+     1,
+     6,
+     7,
+     4,
+     2,
+     8,
+     5
+    ]
+   ],
+   "donnes": 24,
+   "techniques": [
+    "hidden",
+    "naked"
+   ]
+  },
+  "takuzu": {
+   "grille": [
+    [
+     1,
+     -1,
+     0,
+     0,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     0,
+     -1,
+     -1
+    ],
+    [
+     0,
+     0,
+     -1,
+     -1,
+     -1,
+     0,
+     -1,
+     1,
+     0,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     0,
+     -1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     0,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1,
+     0,
+     -1,
+     0,
+     1,
+     -1,
+     -1
+    ],
+    [
+     0,
+     -1,
+     -1,
+     -1,
+     -1,
+     0,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     0,
+     -1,
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     0,
+     -1,
+     -1,
+     0,
+     1,
+     -1
+    ],
+    [
+     0,
+     -1,
+     -1,
+     0,
+     -1,
+     0,
+     -1,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "solution": [
+    [
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "donnes": 40
+  },
+  "echecs": {
+   "solution": "1. Dxh7+! Dxh7 2. Cf7#",
+   "consigne": "Blancs font échec et mat en 2 coups"
+  },
+  "devinettes": [
+   {
+    "q": "Pendant une course, tu doubles le deuxième. À quelle place es-tu ?",
+    "r": "Deuxième"
+   },
+   {
+    "q": "J’ai des dents, mais pas de bouche",
+    "r": "Le peigne"
+   }
+  ],
+  "toki": {
+   "tp": "waso lili li tawa suli mute",
+   "fr": "Le petit oiseau fait un très grand voyage."
+  }
+ }
+}
