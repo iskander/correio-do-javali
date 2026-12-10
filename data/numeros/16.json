@@ -207,6 +207,13 @@
      "titre": "L'essence flambe après l'attaque contre l'Iran",
      "date": "2026-03-10",
      "note": "guerre avec l'Iran depuis le 28 février, prix de l'essence"
+    },
+    {
+     "url": "https://www.kttc.com/2026/12/04/ap-calls-minnesotas-1st-congressional-district-race-jake-johnson/",
+     "media": "KTTC (AP)",
+     "titre": "AP attribue la 1re circonscription du Minnesota",
+     "date": "2026-12-04",
+     "note": "260 sièges démocrates, deux seconds tours en Louisiane le 12/12"
     }
    ],
    "images": []
@@ -2168,15 +2175,11 @@
   },
   {
    "rubrique": "chroniques",
-   "titre": "Lieux mentaux : mon premier lieu sûr",
+   "titre": "Endroit intérieur : mon premier endroit sûr",
    "langue": "fr",
    "ia": [
     {
      "l": "O",
-     "n": "i"
-    },
-    {
-     "l": "T",
      "n": "i"
     }
    ],
