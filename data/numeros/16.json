@@ -2170,7 +2170,21 @@
      "n": "i"
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "url": "https://youtu.be/LModixU3oN8",
+     "media": "Le Wagon",
+     "titre": "HandSpell, présentation du projet de fin de bootcamp",
+     "note": "vidéo de présentation citée dans la chronique",
+     "video": true
+    },
+    {
+     "url": "https://handspellfe.streamlit.app",
+     "media": "HandSpell",
+     "titre": "L'application HandSpell (alphabet de la langue des signes américaine)",
+     "note": "webapp citée dans la chronique"
+    }
+   ],
    "images": []
   },
   {

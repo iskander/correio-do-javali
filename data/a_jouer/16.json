@@ -6,5 +6,13 @@
   "texte_fr": "Tournez les boutons, découpez en tokens, devinez le mot suivant et comparez modèle de base et assistant, avec un vrai petit modèle de langage.",
   "texte_pt": "Roda os botões, corta em tokens, adivinha a palavra seguinte e compara modelo de base e assistente, com um verdadeiro pequeno modelo de linguagem.",
   "texte_en": "Turn the knobs, cut text into tokens, guess the next word and compare a base model with an assistant, using a real small language model."
+ },
+ {
+  "titre": "HandSpell",
+  "url": "https://handspellfe.streamlit.app",
+  "image": "img/jeux/handspell.png",
+  "texte_fr": "Une application de projet de bootcamp qui lit l’alphabet de la langue des signes américaine : traduire, apprendre, puis jouer à épeler avec les mains.",
+  "texte_pt": "Uma aplicação de projeto de bootcamp que lê o alfabeto da língua gestual americana: traduzir, aprender e depois jogar a soletrar com as mãos.",
+  "texte_en": "A bootcamp project app that reads the American Sign Language alphabet: translate, learn, then play at spelling words with your hands."
  }
 ]
